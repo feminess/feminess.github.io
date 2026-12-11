@@ -1412,7 +1412,9 @@ footer.site-footer .tagline{font:600 11px/1.4 'Manrope',sans-serif!important;let
 </style><style id="gs-gold-final">:root{--gold-text:linear-gradient(115deg,#8A6A3A 0%,#C9A24D 22%,#F3DFA8 45%,#C9A24D 68%,#8A6A3A 88%,#C9A24D 100%);--gold-btn:linear-gradient(90deg,#8A6A3A 0%,#C9A24D 25%,#F3DFA8 50%,#C9A24D 75%,#8A6A3A 100%)}
 .page h1,.page .hero h1,.page .hero .sub,.page .gs-gold,.page .gs-quote,.page .italic,.page .lg h2,.page .lg-quote,.page .lg .lg-quote,.modal .gold-text,.page .gold-text{background-image:var(--gold-text)!important;background-size:auto!important}
 .page .btn,.btn,.page .btn.lg-btn,.lg .btn.lg-btn,.page .top-banner,.top-banner,#_form_591_ ._submit,.sticky-cta .btn,body .page .lg a.btn.lg-btn,body .lg-in a.btn.lg-btn,.modal-overlay .modal #_form_591_ button._submit{background-image:var(--gold-btn)!important}
-@media (min-width:900px){.page section[data-s="mach"] .gs-wrap .gs-copy blockquote.gs-quote{padding:.5em 24px .6em!important}}</style></head>
+@media (min-width:900px){.page section[data-s="mach"] .gs-wrap .gs-copy blockquote.gs-quote{padding:.5em 24px .6em!important}}</style><style id="gs-batch5">.page section[data-s="mehr"] .italic{font-size:46px!important}
+@media (max-width:899px){.page section[data-s="mehr"] .italic{font-size:clamp(26px,9.4vw,37px)!important}}
+@media (max-width:899px){.page section[data-s="mehr"] .wrap p.italic{margin-left:-20px!important;margin-right:-20px!important;padding-left:20px!important;padding-right:20px!important;max-width:none!important}}.page .lg .lg-q1{margin-bottom:26px!important}</style></head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NQMQT7QH" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -1780,6 +1782,7 @@ function list(){return [].slice.call(document.querySelectorAll(sel)).filter(func
 function lines(e){var r=document.createRange();r.selectNodeContents(e);var s={},bad=0,mx=e.clientWidth-30;[].forEach.call(r.getClientRects(),function(x){if(x.width>2){s[Math.round(x.top/6)]=1;if(x.width>mx)bad=1}});return bad?99:Object.keys(s).length}
 function nb(e){if(e.getAttribute('data-nb')||e.querySelector('br'))return;e.setAttribute('data-nb','1');var w=e.textContent.trim().split(/\s+/);if(w.length>3){var l=w.pop();e.textContent=w.join(' ')+' '+l}}
 function fit(e){
+ if(e.closest('section[data-s="mehr"]')){e.style.removeProperty('font-size');return}
  if(window.innerWidth>=900){e.style.removeProperty('font-size');return}
  var words=e.textContent.trim().split(/\s+/).length,hi=words<=2?44:52,lo=Math.min(34,Math.floor(innerWidth/12));
  var set=function(f){e.style.setProperty('font-size',f+'px','important')};
