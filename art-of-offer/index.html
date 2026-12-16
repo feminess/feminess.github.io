@@ -1548,5 +1548,23 @@ window.addEventListener('load',run);run();
 .page .aoo-price .aoo-new b{font:400 76px/1.1 "Instrument Serif",Georgia,serif;color:#F3DFA8;vertical-align:-.08em;margin-left:6px;white-space:nowrap}
 .page .spc-last .aoo-offer .btn{margin:0!important;line-height:1.5!important;padding:12px 14px!important;min-height:56px;height:auto!important;display:flex!important;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;text-wrap:balance}@media (min-width:900px){.page .spc-last .aoo-offer .btn{max-width:420px;margin:0 auto!important}}
 @media (min-width:900px){.page section.spc-last{padding:100px 40px!important}.page .spc-last .aoo-offer{padding:58px 50px 52px}}
+
+/* Header mit Terrassenbild, dunkle Schrift auf hellem Himmel */
+.page section.hero{background:linear-gradient(180deg,#d3bbb4 0,#f3c9a0 calc(100% - 330px),rgba(243,201,160,0) calc(100% - 230px)),url('header.webp') 84% 100%/auto 360px no-repeat #f3c9a0!important;padding-bottom:320px!important;min-height:0!important}
+.page section.hero::before,.page section.hero::after{display:none!important}
+.page section.hero h1,.page section.hero .sub,.page section.hero .sub span,.page section.hero .why{background:none!important;color:#10261E!important;-webkit-text-fill-color:#10261E!important;text-shadow:none!important;filter:none!important}
+.page section.hero .btn{background:#10261E!important;color:#F3DFA8!important;-webkit-text-fill-color:#F3DFA8!important}
+@media (min-width:900px){
+.page section.hero{background:linear-gradient(90deg,rgba(255,236,214,.5) 0,rgba(255,236,214,.3) 40%,rgba(255,236,214,0) 62%),url('header.webp') 100% 100%/cover no-repeat #f3c9a0!important;padding-bottom:80px!important;min-height:max(640px,52vw)!important}
+.page section.hero .sub .aoo-one{font-size:min(3.6vw,54px)}
+.page section.hero{padding:40px 48px!important;min-height:56.25vw!important;display:flex!important;flex-direction:column;justify-content:center}
+.page section.hero .wrap{width:100%;box-sizing:border-box;margin-top:0!important;margin-bottom:0!important}
+.page section.hero h1{margin:0 0 6px!important}
+.page section.hero .sub{margin:0!important}
+.page section.hero .sub .aoo-one{font-size:min(3.3vw,50px);line-height:1.9}
+.page section.hero .sub .s3{margin-top:2px!important}
+.page section.hero .why{max-width:540px;margin:20px 0 0!important;font-size:18px!important;line-height:1.55!important}
+.page section.hero .btn{margin:24px 0 0!important}
+}
 </style>
 </body></html>
