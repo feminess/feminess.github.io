@@ -29,7 +29,12 @@ h1{font-size:clamp(44px,7vw,76px)}
 h2{font-size:clamp(36px,5vw,52px)}
 h3{font-size:30px}
 .ey{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#8A6A3A;margin-bottom:10px}
-.hero{color:var(--paper);min-height:78vh;display:flex;align-items:center;background:linear-gradient(rgba(8,16,12,.55),rgba(8,16,12,.78)),url('spc-hero.webp') 40% center/cover no-repeat #1a1208}
+.hero{color:var(--paper);background:#140f09;padding:0 0 70px}
+.hero-img{position:relative;height:min(56.25vw,72vh)}
+.hero-img img{display:block;width:100%;height:100%;object-fit:cover;object-position:57% top}
+.hero-img:after{content:'';position:absolute;inset:55% 0 -1px;background:linear-gradient(rgba(20,15,9,0),#140f09)}
+.hero .wrap{position:relative;margin-top:-7vw;padding:0 22px}
+@media (max-width:700px){.hero-img{height:100vw}.hero .wrap{margin-top:-40px}}
 .hero .ey,.dark .ey{color:#F3DFA8}
 .script{display:block;font-family:'Amsterdam Four',cursive;font-size:clamp(34px,7vw,66px);line-height:1.4;padding:.7em .5em .3em;margin:.05em 0 -.1em;background:var(--gold-text);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.lead{max-width:560px;margin:6px auto 0}
@@ -47,6 +52,11 @@ h3{font-size:30px}
 .card li:before{content:'✓';position:absolute;left:0;color:#8A6A3A;font-weight:800}
 .dark{background:var(--emerald);color:var(--paper)}
 .dark p.lead{max-width:600px;margin:18px auto 0}
+.cal{margin-top:34px;background:#fff;border-radius:10px;overflow:hidden}
+.cal iframe{display:block;width:100%;height:720px;border:0}
+.cal-alt{margin-top:16px;font-size:14px}
+.cal-alt a{color:#F3DFA8}
+@media (max-width:700px){.dark{padding-left:10px;padding-right:10px}.cal iframe{height:1050px}}
 footer{background:#10261E;padding:34px 22px;border-top:1px solid #2C4734}
 footer img{width:150px}
 footer a{color:#DED0B3;font-size:13px;margin:0 10px}
@@ -58,7 +68,7 @@ footer a{color:#DED0B3;font-size:13px;margin:0 10px}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NQMQT7QH" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <main>
-<section class="hero"><div class="wrap"><p class="ey">Deine Buchung war erfolgreich</p><h1>Danke für dein Vertrauen!</h1><span class="script">Willkommen</span><p class="lead">Schön, dass du bei <strong>Art of Offer</strong> dabei bist. Jetzt richtest du nur noch deinen Zugang zum Memberbereich ein, und dann kann es losgehen.</p><a class="btn" href="#zugang">So kommst du zu deinen Inhalten</a></div></section>
+<section class="hero"><div class="hero-img"><img src="spc-hero.webp" alt=""></div><div class="wrap"><p class="ey">Deine Buchung war erfolgreich</p><h1>Danke für dein Vertrauen!</h1><span class="script">Willkommen</span><p class="lead">Schön, dass du bei <strong>Art of Offer</strong> dabei bist. Jetzt richtest du nur noch deinen Zugang zum Memberbereich ein, und dann kann es losgehen.</p><a class="btn" href="#zugang">So kommst du zu deinen Inhalten</a></div></section>
 
 <section id="zugang"><div class="wrap"><p class="ey">Zugang zum Memberbereich</p><h2>So kommst du zu Art of Offer</h2>
 <ol class="steps">
@@ -69,7 +79,7 @@ footer a{color:#DED0B3;font-size:13px;margin:0 10px}
 
 <section class="content"><div class="wrap"><p class="ey">Dein Kurs</p><h2>Das erwartet dich in Art of Offer</h2><div class="cards"><article class="card"><p class="ey">Modul 1</p><h3>Dein Angebot</h3><ul><li><strong>Das Fundament deines Angebots:</strong> Was du wirklich lieferst, für wen und mit welchem Ergebnis</li><li><strong>Mitbewerberanalyse:</strong> Du siehst, was es am Markt gibt, und findest die Lücke, die nur du füllen kannst</li><li><strong>Dein anziehendes Angebot erstellen:</strong> Du baust ein Angebot, das deine Soulclients sofort haben wollen</li><li><strong>So präsentierst du dein Angebot:</strong> Du beschreibst es klar, selbstbewusst und in deinen eigenen Worten</li><li><strong>Workbook:</strong> Du arbeitest alles Schritt für Schritt direkt für dein Business aus</li></ul></article><article class="card"><p class="ey">Modul 2</p><h3>Dein Preis</h3><ul><li><strong>Dein optimaler Preis:</strong> Du findest den Preis, der deinem Wert, deinem Markt und deinen Zielen entspricht</li><li><strong>Workbook:</strong> Du rechnest deinen Preis durch und verankerst ihn, damit du ihn auch aussprechen kannst</li></ul></article></div></div></section>
 
-<section class="dark"><div class="wrap"><p class="ey">Deine persönliche Begleitung</p><h2>Buch dir deinen Termin mit einer Feminess Mentorin</h2><p class="lead">Du kannst dir zusätzlich einen Termin mit einer unserer Feminess Mentorinnen buchen. Such dir einfach den Zeitpunkt aus, der für dich passt.</p><a class="btn" href="https://calendly.com/feminess-mentorinnen/rise-up-call" target="_blank" rel="noopener">Termin buchen</a></div></section>
+<section class="dark"><div class="wrap"><p class="ey">Deine persönliche Begleitung</p><h2>Buch dir deinen Termin mit einer Feminess Mentorin</h2><p class="lead">Du kannst dir zusätzlich einen Termin mit einer unserer Feminess Mentorinnen buchen. Such dir direkt hier den Zeitpunkt aus, der für dich passt.</p><div class="cal"><iframe src="https://calendly.com/feminess-mentorinnen/rise-up-call?embed_domain=feminess.github.io&amp;embed_type=Inline" title="Termin mit einer Feminess Mentorin buchen" loading="lazy"></iframe></div><p class="cal-alt">Der Kalender wird nicht angezeigt? <a href="https://calendly.com/feminess-mentorinnen/rise-up-call" target="_blank" rel="noopener">Hier kannst du direkt buchen.</a></p></div></section>
 </main>
 <footer><img src="../Bilder/Feminess-Logo-Gold.png" alt="Feminess"><div><a href="../Impressum/">Impressum</a><a href="../Datenschutz/">Datenschutz</a></div></footer>
 </body>
