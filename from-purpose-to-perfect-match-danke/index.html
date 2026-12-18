@@ -64,6 +64,13 @@ footer{background:#10261E;padding:34px 22px;border-top:1px solid #2C4734}
 footer img{width:150px}
 footer a{color:#DED0B3;font-size:13px;margin:0 10px}
 @media (max-width:700px){section{padding:60px 20px}.cards{grid-template-columns:1fr}.btn{display:block;padding:18px 16px}}
+/* Gold-Verlauf statt Braun/Gelb */
+:root{--gt-light:linear-gradient(115deg,#7A5A2A 0%,#B8893A 35%,#D4A94F 55%,#B8893A 75%,#7A5A2A 100%);--gt-dark:linear-gradient(115deg,#C9A24D 0%,#F3DFA8 50%,#C9A24D 100%)}
+.ey,.num,.card li:before,.cal-alt a,.gains li:before,.gains strong,.cal-h{-webkit-background-clip:text;background-clip:text;color:transparent;background-image:var(--gt-light)}
+.ey{display:inline-block}
+.hero .ey,.dark .ey,.cal-alt a,.gains li:before,.gains strong,.cal-h{background-image:var(--gt-dark);color:transparent}
+.cal-alt a{text-decoration-color:#C9A24D}
+.gains li:before{display:inline-block}
 </style>
 </head>
 <body>
