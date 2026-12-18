@@ -68,6 +68,14 @@ footer{background:#10261E;padding:34px 22px;border-top:1px solid #2C4734}
 footer img{width:150px}
 footer a{color:#DED0B3;font-size:13px;margin:0 10px}
 @media (max-width:700px){section{padding:60px 20px}.cards{grid-template-columns:1fr}.btn{display:block;padding:18px 16px}}
+/* Goldverlauf statt Flachfarben */
+:root{--gold-dark:linear-gradient(115deg,#6B4E22 0%,#9A7430 30%,#C9A24D 50%,#9A7430 70%,#6B4E22 100%)}
+.ey,.num,.cal-alt a,.perk h3,footer a,.card li:before{background:var(--gold-dark);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.ey,.num{display:inline-block}
+.hero .ey,.dark .ey,.perk h3,.cal-alt a,footer a{background:linear-gradient(115deg,#B58A3E 0%,#E3C37A 30%,#F7E7B8 50%,#E3C37A 70%,#B58A3E 100%);-webkit-background-clip:text;background-clip:text}
+.cal-alt a{text-decoration-color:#C9A24D}
+footer a{text-decoration-color:#C9A24D}
+.dark .wrap>.ey{margin-bottom:10px}
 </style>
 </head>
 <body>
