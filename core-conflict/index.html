@@ -884,6 +884,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .text-inner p { font-size: 19px; line-height: 1.8; }
   @media (min-width: 901px) { .text-inner p { font-size: clamp(19px, 1.55vw, 23px); } }
   @media (max-width: 640px) { .text-inner p { font-size: 18.5px; } .hero-sub { line-height: 1.6; } .text-inner p { line-height: 1.6; } }
+  /* Karten und Liste in derselben Größe wie der Hero-Text */
+  .journey-card p, .fuer-wen-list li { font-size: 19px; line-height: 1.7; }
+  .fuer-wen-list li.fuer-wen-lead { display: block; text-align: center; font-family: 'Instrument Serif', serif; font-size: 30px; line-height: 1.35; color: var(--gold-c); }
+  .fuer-wen-list li.fuer-wen-lead::before { display: none; }
+  .fuer-wen-list li.fuer-wen-lead:hover { transform: none; }
+  @media (min-width: 901px) { .journey-card { flex-basis: 420px; } .journey-card p, .fuer-wen-list li { font-size: clamp(19px, 1.55vw, 23px); } .fuer-wen-list li.fuer-wen-lead { font-size: 34px; } .fuer-wen-inner { max-width: 860px; } }
+  @media (max-width: 640px) { .journey-card p, .fuer-wen-list li { font-size: 18.5px; line-height: 1.6; } .fuer-wen-list li.fuer-wen-lead { font-size: 26px; } }
 </style>
 </head>
 <body>
@@ -1017,7 +1024,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="fuer-wen-card">
     <ul class="fuer-wen-list">
-      <li>Du spürst tief in dir: „Das kann doch nicht alles gewesen sein!“<br>Ich will mehr vom Leben</li>
+      <li class="fuer-wen-lead">Du spürst tief in dir: „Das kann doch nicht alles gewesen sein!“</li>
+      <li>Ich will mehr vom Leben</li>
       <li>Du merkst, dass du dich immer wieder selbst zurückhältst.</li>
       <li>Du willst nicht länger nur funktionieren, sondern dein Leben wirklich genießen.</li>
       <li>Du bist bereit, alte Prägungen und innere Konflikte loszulassen.</li>
