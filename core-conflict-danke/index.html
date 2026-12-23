@@ -100,6 +100,14 @@ footer a{text-decoration-color:#C9A24D}
 <!-- Calendly Inline-Widget Beginn -->
 <div class="calendly-inline-widget" data-url="https://calendly.com/feminess-mentorinnen/rise-up-call?primary_color=861627&amp;utm_source=core-conflict&amp;hide_gdpr_banner=1" style="min-width:320px;height:700px;"></div>
 <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+/* Kalender so hoch wie sein Inhalt, damit er nicht in sich scrollt */
+window.addEventListener('message',function(e){
+  if(e.origin!=='https://calendly.com'||!e.data||e.data.event!=='calendly.page_height')return;
+  var h=parseInt(e.data.payload.height,10);
+  if(h>400)document.querySelector('.calendly-inline-widget').style.height=h+'px';
+});
+</script>
 <!-- Calendly Inline-Widget Ende -->
 </div></div></section>
 </main>
