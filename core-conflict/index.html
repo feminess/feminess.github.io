@@ -880,6 +880,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero .btn-primary { font-size: 1rem; padding: 20px 24px; }
     h1.hero-title em.script { font-size: 0.8em; }
   }
+  /* Fließtext in derselben Größe wie der Hero-Text */
+  .text-inner p { font-size: 19px; line-height: 1.8; }
+  @media (min-width: 901px) { .text-inner p { font-size: clamp(19px, 1.55vw, 23px); } }
+  @media (max-width: 640px) { .text-inner p { font-size: 18.5px; } .hero-sub { line-height: 1.6; } .text-inner p { line-height: 1.6; } }
 </style>
 </head>
 <body>
