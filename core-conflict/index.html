@@ -19,17 +19,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
 
+  @font-face {
+    font-family: 'Amsterdam Four';
+    src: url('../fonts/AmsterdamFour.woff') format('woff'), url('../fonts/AmsterdamFour.ttf') format('truetype');
+    font-display: swap;
+  }
   :root {
-    --bg:            #0d2420;
-    --bg-alt:        #123830;
+    --bg:            #10261e;
+    --bg-alt:        #112e1f;
     --green-dark:    #1b5c50;
-    --sand:          #cda86a;
-    --cream:         #f3ede2;
-    --cream-soft:    rgba(243,237,226,0.68);
-    --hairline:      rgba(243,237,226,0.14);
+    --sand:          #c9a24d;
+    --sand-line:     #ded0b3;
+    --cream:         #f5efe5;
+    --cream-deep:    #e9dcc0;
+    --paper:         #faf6ef;
+    --ink:           #10261e;
+    --ink-soft:      #3d4a43;
+    --cream-soft:    rgba(245,239,229,0.82);
+    --hairline:      rgba(245,239,229,0.14);
     --gold-a:        #8A6A3A;
     --gold-b:        #C9A24D;
     --gold-c:        #F3DFA8;
+    --gold-btn:      linear-gradient(90deg, #8A6A3A 0%, #C9A24D 25%, #F3DFA8 50%, #C9A24D 75%, #8A6A3A 100%);
+    --gold-light:    linear-gradient(115deg, #8A6A3A 0%, #C9A24D 22%, #F3DFA8 45%, #C9A24D 68%, #8A6A3A 88%, #C9A24D 100%);
+    --gold-dark:     linear-gradient(115deg, #6b4e22 0%, #9a7430 30%, #b58a3e 50%, #9a7430 70%, #6b4e22 100%);
     --header-footer: #07291d;
   }
 
@@ -680,6 +693,125 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .popup-box p { font-size: 15px; color: var(--cream-soft); line-height: 1.65; margin-bottom: 28px; }
 
+
+  /* ═══════════ Feminess CI: Creme / Dunkelgrün / Gold ═══════════ */
+  body { background: var(--cream); color: var(--ink); }
+
+  /* Gold auf hellen Flächen dunkler, damit lesbar */
+  h1 em, h2 em, h3 em { background-image: var(--gold-dark); }
+  .journey-section h2 em, .testimonials-section h2 em, .popup-box h2 em, .fuer-wen-card em { background-image: var(--gold-light); }
+
+  /* Schreibschrift-Akzent (Padding verhindert abgeschnittene Buchstaben) */
+  h1 em.script, h2 em.script {
+    display: inline-block;
+    font-family: 'Amsterdam Four', cursive;
+    line-height: 1.7;
+    padding: 0.15em 0.35em;
+    margin: -0.1em -0.2em;
+  }
+
+  .top-banner { background: var(--gold-btn); }
+  .top-banner p { color: var(--ink); }
+
+  /* HERO */
+  .hero { background: linear-gradient(180deg, var(--paper) 0%, var(--cream) 100%); }
+  .hero::before, .hero::after { display: none; }
+  .hero-title { color: var(--ink); font-size: 46px; margin-bottom: 26px; }
+  .hero-text { padding-top: 40px; padding-bottom: 48px; }
+  h1.hero-title em.script { font-size: 0.74em; margin-top: 0.1em; }
+  .hero-sub { color: var(--ink-soft); }
+  .hero-image-wrap::before {
+    background: linear-gradient(to right, var(--cream) 0%, rgba(245,239,229,0) 28%),
+                linear-gradient(to top, var(--cream) 0%, rgba(245,239,229,0) 16%);
+  }
+
+  .section-title, .final-cta h2 { font-size: 58px; }
+
+  /* TEXT */
+  .text-section { background: linear-gradient(180deg, var(--cream) 0%, var(--cream-deep) 100%); }
+  .text-inner p { color: var(--ink-soft); text-align: center; font-size: 20px; }
+  .callout-box {
+    background: var(--paper);
+    border: 1px solid var(--sand-line);
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 18px 50px rgba(110,87,38,0.12);
+  }
+  .callout-box p { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 28px; line-height: 1.45; color: #6e5726; }
+  .callout-box p strong { color: var(--ink); font-weight: 400; }
+
+  /* KARTEN */
+  .journey-section { background: radial-gradient(90% 50% at 50% 0%, var(--green-dark) 0%, rgba(27,92,80,0) 70%), #0d2420; }
+  .journey-section .section-title { color: var(--gold-c); }
+  .journey-blob { display: none; }
+  .journey-card {
+    background: var(--cream);
+    border: 1px solid var(--sand-line);
+    border-radius: 18px;
+    overflow: visible;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.28);
+  }
+  .journey-card h3 { color: var(--ink); }
+  .journey-card p { color: var(--ink-soft); font-size: 17px; }
+  .journey-track { padding-top: 18px; padding-bottom: 30px; }
+  .journey-num { width: 56px; height: 56px; font-size: 1.5rem; }
+
+  /* BRIDGE */
+  .bridge-section { background: linear-gradient(180deg, var(--paper) 0%, var(--cream) 100%); }
+  .bridge-inner { max-width: 760px; }
+  .bridge-inner .section-eyebrow { color: var(--ink); }
+  .bridge-title { color: var(--ink); }
+  h2.bridge-title em.script { font-size: 0.82em; margin-top: 0.15em; }
+
+  /* FÜR WEN */
+  .fuer-wen-section { background: linear-gradient(180deg, var(--cream) 0%, var(--cream-deep) 100%); padding-top: 60px; }
+  .fuer-wen-section::before { display: none; }
+  .fuer-wen-inner { max-width: 780px; }
+  .fuer-wen-header .section-title { color: var(--ink); }
+  .fuer-wen-card {
+    background: radial-gradient(90% 60% at 80% 0%, var(--green-dark) 0%, rgba(27,92,80,0) 70%), var(--bg);
+    border: 1px solid var(--gold-a);
+    border-radius: 18px;
+    padding: 20px 34px;
+    box-shadow: 0 24px 60px rgba(16,38,30,0.28);
+  }
+  .fuer-wen-list { gap: 0; }
+  .fuer-wen-list li {
+    background: none; border: none; border-radius: 0;
+    border-bottom: 1px solid var(--hairline);
+    padding: 20px 0;
+    font-size: 19px;
+    color: var(--cream);
+    align-items: flex-start;
+  }
+  .fuer-wen-list li:last-child { border-bottom: none; }
+  .fuer-wen-list li:hover { background: none; transform: translateX(4px); }
+  .fuer-wen-list li::before, .fuer-wen-list li:hover::before {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 24px; height: 24px; margin-top: 3px;
+    border-radius: 50%;
+    background: var(--gold-btn);
+    color: var(--ink);
+    font-size: 13px;
+  }
+
+  /* STIMMEN */
+  .testimonials-section { background: radial-gradient(90% 50% at 50% 0%, var(--green-dark) 0%, rgba(27,92,80,0) 70%), #0d2420; border-top: none; }
+  .testimonials-header .section-title { color: var(--cream); }
+  .testimonial-card { background: var(--cream); border: 1px solid var(--sand-line); border-radius: 18px; padding: 34px 30px; }
+  .testimonial-text { color: var(--ink); }
+  .testimonial-author { color: #6e5726; }
+
+  /* FINAL */
+  .final-cta { background: linear-gradient(180deg, var(--cream) 0%, var(--cream-deep) 100%); }
+  .final-cta-inner { max-width: 780px; }
+  .final-cta h2 { color: var(--ink); }
+  .final-cta p { color: var(--ink-soft); font-size: 20px; }
+  .final-cta .callout-final { color: #6e5726; font-size: 26px; }
+
+  /* POPUP */
+  .popup-box { border-radius: 18px; border: 1px solid var(--gold-a); }
+
   /* ── RESPONSIVE ── */
   @media (max-width: 900px) {
     .hero { grid-template-columns: 1fr; min-height: auto; }
@@ -713,6 +845,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .btn-primary, .btn-cta { width: 100%; text-align: center; }
     .popup-box { padding: 36px 24px 28px; }
   }
+  @media (max-width: 900px) {
+    .hero-image-wrap::before { background: linear-gradient(to bottom, var(--cream) 0%, rgba(245,239,229,0) 14%); }
+  }
+  @media (max-width: 640px) {
+    .hero-title { font-size: 34px; }
+    .section-title, .bridge-title, .final-cta h2 { font-size: 34px; }
+    .journey-header .section-title { font-size: 28px; }
+    .fuer-wen-header .section-title { font-size: 33px; }
+    .text-inner p { font-size: 18px; }
+    .callout-box p { font-size: 23px; }
+    .fuer-wen-card { padding: 8px 20px; }
+    .fuer-wen-list li { font-size: 17px; }
+  }
 </style>
 </head>
 <body>
@@ -733,7 +878,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="hero-text">
     <h1 class="hero-title">
       Manchmal verändert eine einzige Erkenntnis alles.<br>
-      Was steht wirklich zwischen dir und <em>dem Leben, von dem du träumst?</em>
+      Was steht wirklich zwischen dir und dem Leben,<br><em class="script">von dem du träumst?</em>
     </h1>
     <p class="hero-sub">
       Diese kostenfreie, tiefenpsychologisch orientierte Analyse „<strong>The Core Conflict</strong>“ hilft dir dabei, in weniger als 10 Minuten unbewusste innere Konflikte zu erkennen und zu verstehen, was dich wirklich zurückhält.
@@ -831,7 +976,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="bridge-inner">
     <span class="bridge-ornament"></span>
     <span class="section-eyebrow">Bereit, deinem blinden Fleck auf die Spur zu kommen?</span>
-    <h2 class="bridge-title">Dann hol dir jetzt deine<br><em>Core Conflict Analyse.</em></h2>
+    <h2 class="bridge-title">Dann hol dir jetzt deine<br><em class="script">Core Conflict Analyse.</em></h2>
     <button class="btn-primary" onclick="openExitPopup()">ICH WILL'S WISSEN</button>
   </div>
 </section>
@@ -844,6 +989,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="fuer-wen-header">
       <h2 class="section-title">Du weißt, da geht noch mehr!<br>Für die Frau, die <em>mehr vom Leben</em> will!</h2>
     </div>
+    <div class="fuer-wen-card">
     <ul class="fuer-wen-list">
       <li>Du spürst tief in dir: „Das kann doch nicht alles gewesen sein!“<br>Ich will mehr vom Leben</li>
       <li>Du merkst, dass du dich immer wieder selbst zurückhältst.</li>
@@ -851,6 +997,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <li>Du bist bereit, alte Prägungen und innere Konflikte loszulassen.</li>
       <li>Du willst endlich deinen eigenen Weg gehen und dir ein Leben nach deinen Vorstellungen erschaffen.</li>
     </ul>
+    </div>
   </div>
 </section>
 
