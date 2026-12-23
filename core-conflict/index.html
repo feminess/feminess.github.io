@@ -891,6 +891,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .fuer-wen-list li.fuer-wen-lead:hover { transform: none; }
   @media (min-width: 901px) { .journey-card { flex-basis: 420px; } .journey-card p, .fuer-wen-list li { font-size: clamp(19px, 1.55vw, 23px); } .fuer-wen-list li.fuer-wen-lead { font-size: 34px; } .fuer-wen-inner { max-width: 860px; } }
   @media (max-width: 640px) { .journey-card p, .fuer-wen-list li { font-size: 18.5px; line-height: 1.6; } .fuer-wen-list li.fuer-wen-lead { font-size: 26px; } }
+  /* Pfeil, Überschriften */
+  .journey-swipe-hint { top: 90px; right: 18px; pointer-events: auto; cursor: pointer; border: none; padding: 0; width: 46px; height: 46px; font-size: 24px; line-height: 1; }
+  .testimonials-header .section-title, .final-cta h2 { font-size: 68px; }
+  .text-inner p strong { font-weight: 800; color: var(--ink); }
+  @media (max-width: 640px) {
+    .testimonials-header .section-title, .final-cta h2 { font-size: 41px; }
+    .hero-q { display: block; font-size: min(8vw, 34px); }
+  }
 </style>
 </head>
 <body>
@@ -911,7 +919,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="hero-text">
     <h1 class="hero-title">
       <span class="hero-lead">Manchmal verändert eine einzige Erkenntnis alles.</span>
-      Was steht wirklich zwischen dir und <em>dem Leben, von dem du träumst?</em>
+      <span class="hero-q">Was steht wirklich zwischen dir und <em>dem Leben, von dem du träumst?</em></span>
     </h1>
     <p class="hero-sub">
       Diese kostenfreie, tiefenpsychologisch orientierte Analyse „<strong>The Core Conflict</strong>“ hilft dir dabei, in weniger als 10 Minuten unbewusste innere Konflikte zu erkennen und zu verstehen, was dich wirklich zurückhält.
@@ -935,7 +943,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       Doch sobald du etwas verändern willst, kommen die Zweifel. Du passt dich wieder an, stellst deine Wünsche hinten an oder fällst trotz all deiner persönlichen Entwicklung in alte Muster zurück.
     </p>
     <p>
-      Dafür gibt es einen Grund!
+      <strong>Dafür gibt es einen Grund!</strong>
     </p>
     <p>
       Was, wenn es dir gar nicht an Mut, Disziplin oder Selbstvertrauen fehlt, sondern alte Prägungen und unbewusste Konflikte noch immer deine Entscheidungen beeinflussen?
@@ -989,7 +997,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </div>
     <button class="journey-arrow next" aria-label="Weiter" onclick="journeyScroll(1)">&rarr;</button>
-    <span class="journey-swipe-hint" aria-hidden="true">&rsaquo;</span>
+    <button type="button" class="journey-swipe-hint" aria-label="Nächste Karte" onclick="journeyScroll(1)">&rsaquo;</button>
   </div>
 
   <div class="journey-dots" id="journeyDots">
@@ -1420,13 +1428,12 @@ var journeyScroll;
   }, { passive: true });
   syncDots();
 
-  // Swipe-Hinweis: einmalig antippen, sobald echt gescrollt wurde, ausblenden
+  // Pfeil (mobil): bleibt tippbar, verschwindet erst bei der letzten Karte
   var swipeHint = document.querySelector('.journey-swipe-hint');
-  var hidesSwipeHint = function () {
-    if (swipeHint) { swipeHint.style.opacity = '0'; swipeHint.style.transition = 'opacity 0.4s ease'; }
-    track.removeEventListener('scroll', hidesSwipeHint);
-  };
-  track.addEventListener('scroll', hidesSwipeHint, { passive: true });
+  track.addEventListener('scroll', function () {
+    var atEnd = track.scrollLeft >= track.scrollWidth - track.clientWidth - 8;
+    if (swipeHint) swipeHint.style.visibility = atEnd ? 'hidden' : 'visible';
+  }, { passive: true });
 
   // Einmaliger "Peek"-Nudge, sobald das Deck sichtbar wird – zeigt, dass mehr Karten folgen
   var peeked = false;
