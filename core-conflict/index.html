@@ -938,6 +938,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* Bridge-Frage noch groesser und fett */
   .bridge-inner .section-eyebrow { font-size: 62px; font-weight: 700; line-height: 1.12; }
   @media (max-width: 640px) { .bridge-inner .section-eyebrow { font-size: min(11.7vw, 48px); line-height: 1.1; max-width: none; } }
+  .nur-mobil { display: none; }
+  @media (max-width: 640px) { .nur-mobil { display: inline; } }
+  /* Fuer-wen Ueberschrift linksbuendig */
+  .fuer-wen-header, .fuer-wen-header .section-title { text-align: left; text-wrap: wrap; }
 </style>
 </head>
 <body>
@@ -1067,7 +1071,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="fuer-wen-section">
   <div class="fuer-wen-inner">
     <div class="fuer-wen-header">
-      <h2 class="section-title">Du weißt, da geht noch mehr!<br>Für die Frau, die <em>mehr vom Leben</em> will!</h2>
+      <h2 class="section-title">Du weißt, da <br class="nur-mobil">geht noch mehr!<br>Für die Frau, die <em>mehr vom Leben</em> will!</h2>
     </div>
     <div class="fuer-wen-card">
     <ul class="fuer-wen-list">
