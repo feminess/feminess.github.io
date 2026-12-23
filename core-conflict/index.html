@@ -914,6 +914,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .journey-header .section-title br { display: none; }
     .journey-card h3 { font-size: 31px; }
   }
+  /* Bridge-Frage groesser mit Absatz; Fuer-wen naeher und groesser */
+  .bridge-inner .section-eyebrow { display: block; font-size: 46px; line-height: 1.25; margin-bottom: 44px; text-wrap: balance; }
+  .bridge-section { padding-bottom: 40px; }
+  .fuer-wen-section { padding-top: 24px; }
+  .fuer-wen-header .section-title { font-size: 66px; }
+  @media (max-width: 640px) {
+    .bridge-inner .section-eyebrow { font-size: 36px; max-width: 340px; margin: 0 auto 32px; }
+    .bridge-section { padding-bottom: 28px; }
+    .fuer-wen-section { padding-top: 20px; }
+    .fuer-wen-header .section-title { font-size: min(9.8vw, 40px); text-wrap: balance; }
+  }
 </style>
 </head>
 <body>
