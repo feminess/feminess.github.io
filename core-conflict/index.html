@@ -930,6 +930,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .testimonials-header .section-title em { background: none; -webkit-text-fill-color: transparent; }
   .final-cta h2 { font-size: 80px; line-height: 1.12; text-wrap: balance; }
   @media (max-width: 640px) { .final-cta h2 { font-size: min(12.5vw, 50px); } }
+  /* Mobil: Bild zuerst, Text darunter */
+  @media (max-width: 900px) {
+    .hero-image-wrap { order: -1; }
+    .hero-image-wrap::before { background: linear-gradient(to top, var(--paper) 0%, rgba(250,246,239,0) 16%); }
+  }
 </style>
 </head>
 <body>
