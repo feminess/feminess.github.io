@@ -951,6 +951,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero-title .hero-lead { margin-bottom: 0.7em; }
     .hero-sub { font-size: 18px; line-height: 1.55; margin-bottom: 22px; }
   }
+  /* Mobil: weniger Luft ueber Marinas Kopf */
+  @media (max-width: 640px) {
+    .hero-img { object-position: center 77%; }
+    .hero-image-wrap::before { background: linear-gradient(to bottom, var(--cream) 0%, rgba(245,239,229,0) 8%); }
+  }
 </style>
 </head>
 <body>
