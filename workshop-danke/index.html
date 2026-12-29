@@ -5,11 +5,11 @@
 <link rel="icon" type="image/png" href="/favicon.png?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Du bist dabei – TRUE SPIRIT Business Workshop | Feminess</title>
+<title>Free Webinar - Danke - Feminess</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -18,262 +18,166 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-NQMQT7QH');</script>
 <!-- End Google Tag Manager -->
 <style>
-  :root {
-    --teal:       #257c6c;
-    --teal-dark:  #1b5c50;
-    --teal-light: #f8f6f2;
-    --teal-pale:  #b8ddd8;
-    --rose:       #cf5a73;
-    --rose-light: #e8a0b0;
-    --sand:       #c2ab8d;
-    --black:      #070808;
-    --dark:       #0d2420;
-    --off-white:  #f8f6f2;
-    --cream:      #f0f5f4;
-    --beige:      #ddecea;
-    --warm-gray:  #5a7a74;
-    --ink:        #0a3828;
-  }
+:root {
+  --ivory:   #FAF6EF;
+  --beige:   #F2E9DA;
+  --tan:     #DED0B3;
+  --green:   #2C4734;
+  --emerald: #112E1F;
+  --text:    #10261E;
+  --muted:   #576954;
+  --gold-grad: linear-gradient(110deg, #8B7239 0%, #CBAB73 30%, #E2D0A6 50%, #CBAB73 72%, #8B7239 100%);
+  --gold-dark: linear-gradient(110deg, #6E5726 0%, #A88643 35%, #C4A163 55%, #A88643 75%, #6E5726 100%);
+}
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  em, i { font-style: normal; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 18px;
-    line-height: 1.75;
-    background: var(--off-white);
-    color: var(--ink);
-    -webkit-font-smoothing: antialiased;
-  }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+em, i { font-style: normal; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--ivory);
+  color: var(--text);
+  font-family: 'Manrope', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
 
-  .page-frame { display: flex; flex-direction: column; }
+.page { width: 100%; overflow: hidden; }
 
-  /* ── PROGRESS BAR ── */
-  .progress-wrap {
-    width: 100%;
-    background: linear-gradient(90deg, #8A6A3A 0%, #C9A24D 22%, #F3DFA8 45%, #C9A24D 68%, #8A6A3A 88%, #C9A24D 100%);
-  }
-  .progress-inner { max-width: 1400px; margin: 0 auto; padding: 16px 33px; }
-  .progress-labels {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-weight: 700;
-    font-size: 12px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-  }
-  .progress-labels .left  { color: var(--dark); }
-  .progress-labels .right { color: var(--dark); }
-  .progress-track { height: 4px; border-radius: 999px; background: rgba(13,36,32,0.18); width: 100%; overflow: hidden; }
-  .progress-fill { height: 100%; width: 100%; border-radius: 999px; background: var(--dark); }
+h1, h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; color: var(--text); }
 
-  /* ── BLOCKS (alternating hell/dunkel) ── */
-  .block {
-    padding: 72px 33px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    background: var(--off-white);
-    border-bottom: 1px solid var(--beige);
-  }
-  .block.dark { background: linear-gradient(135deg, #1b5c50 0%, #0d2420 100%); border-bottom: none; }
+.gold-text {
+  background-image: var(--gold-dark);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent; -webkit-text-fill-color: transparent;
+}
 
-  .block h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 600;
-    font-style: normal;
-    font-size: clamp(28px, 4vw, 40px);
-    line-height: 1.25;
-    letter-spacing: -0.5px;
-    color: var(--ink);
-    margin-bottom: 24px;
-    max-width: 780px;
-  }
-  .block.dark h2 { color: #fff; }
-  .block h2 em { font-style: normal; font-weight: 600; color: inherit; }
+/* ── TOP BANNER (Fortschritt) ── */
+.topbar { background: var(--gold-grad); color: var(--text); padding: 18px 22px; text-align: left; }
+.topbar-labels {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-weight: 800; font-size: 12px; letter-spacing: .1em; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.topbar-track { height: 4px; border-radius: 999px; background: rgba(16,38,30,.2); overflow: hidden; }
+.topbar-fill { height: 100%; width: 90%; border-radius: 999px; background: var(--text); }
 
-  .block .lead {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 18px;
-    line-height: 1.75;
-    color: var(--warm-gray);
-    max-width: 620px;
-    margin: 0 auto 32px;
-  }
-  .block.dark .lead { color: #fff; }
-  .block .lead strong { font-weight: 700; color: var(--ink); }
-  .block.dark .lead strong { color: #fff; }
+/* ── SEKTIONEN (hell, mit weichen Übergängen) ── */
+section.block { padding: 72px 22px; text-align: center; }
+.s-ivory { background: var(--ivory); }
+.s-beige { background: #f5efe5; }
+section.s-ivory { padding-bottom: 24px; }
+section.s-beige { padding-top: 40px; }
+section.s-intro { padding-bottom: 0; }
+section.s-beige:not(.s-intro) { padding-top: 24px; }
+.s-dark  { background: var(--emerald); color: var(--beige); }
+.s-tan   { background: #f5efe5; }
 
-  .video-wrap {
-    width: 100%;
-    max-width: 680px;
-    margin: 0 auto 8px;
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid rgba(255,255,255,0.15);
-    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
-  }
+/* Dunkle Flaechen: sanft gewoelbte Kanten statt Farbverlaeufen (die mischen sich zu Grau) */
+:root { --curve: 0px; }
+section.s-dark { border-radius: 50% / var(--curve); margin: calc(var(--curve) * -1) 0; padding: calc(72px + var(--curve)) 22px; position: relative; z-index: 2; }
+section.s-beige { padding-bottom: calc(72px + var(--curve)); }
+section.s-tan { padding-top: calc(72px + var(--curve)); padding-bottom: calc(72px + var(--curve)); }
 
-  /* ── SECTION LABEL (Schritt-Kicker) ── */
-  .step-kicker {
-    display: inline-flex;
-    align-items: center;
-    gap: 14px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    color: var(--teal);
-    margin-bottom: 20px;
-  }
-  .block.dark .step-kicker { color: var(--teal-light); }
-  .step-kicker::after { content: ''; display: block; width: 60px; height: 1px; background: currentColor; opacity: 0.5; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-size: 11px; font-weight: 800; letter-spacing: .19em; text-transform: uppercase;
+  color: #8B7239; margin-bottom: 16px;
+}
+.eyebrow::after { content: ''; display: block; width: 40px; height: 1px; background: currentColor; opacity: .5; }
+.s-dark .eyebrow { color: #CBAB73; }
 
-  .microtext {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 15px;
-    color: var(--warm-gray);
-    margin-top: 16px;
-  }
-  .block.dark .microtext { color: #fff; opacity: 0.85; }
+.block h1, .block h2 { line-height: 1.1; letter-spacing: -.02em; margin: 0 auto 20px; }
+.block h1 { font-size: clamp(30px, 7.5vw, 44px); max-width: 24ch; }
+.block h2 { font-size: clamp(30px, 7vw, 42px); max-width: 28ch; }
+.s-dark h2 { color: var(--beige); }
+.s-dark .gold-text { background-image: var(--gold-grad); }
 
-  /* ── BUTTONS: ein Typ, immer eine Pille ── */
-  .cal-buttons { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin: 8px auto 0; }
-  .cal-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background: linear-gradient(90deg, #8A6A3A 0%, #C9A24D 22%, #F3DFA8 45%, #C9A24D 68%, #8A6A3A 88%, #C9A24D 100%);
-    color: var(--dark);
-    text-decoration: none;
-    padding: 20px 40px;
-    border-radius: 999px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 16px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    border: none;
-    cursor: pointer;
-    animation: pulse-btn 2.2s ease-in-out infinite;
-    transition: opacity 0.2s ease;
-  }
-  .cal-btn:hover { opacity: 0.88; animation-play-state: paused; }
-  .cal-btn svg { width: 18px; height: 18px; flex-shrink: 0; }
-  .cal-btn-emoji { font-size: 16px; line-height: 1; flex-shrink: 0; }
-  @keyframes pulse-btn {
-    0%, 100% { transform: scale(1);     box-shadow: 0 6px 28px rgba(138,106,58,0.40); }
-    50%      { transform: scale(1.04);  box-shadow: 0 10px 36px rgba(138,106,58,0.58); }
-  }
+p.lead { font-size: 16px; line-height: 1.65; color: var(--text); max-width: 40ch; margin: 0 auto 20px; }
+p.lead:last-of-type { margin-bottom: 32px; }
+p.lead strong { font-weight: 700; }
+.s-dark p.lead { color: var(--beige); }
 
-  /* ── AGENDA ── */
-  .agenda-day { width: 100%; max-width: 720px; margin-bottom: 44px; text-align: left; }
-  .agenda-day:last-child { margin-bottom: 0; }
-  .agenda-day-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: var(--teal-light);
-    margin-bottom: 14px;
-  }
-  .agenda-day-label::before { content: ''; display: block; width: 18px; height: 1px; background: var(--teal-light); opacity: 0.5; }
-  .agenda-day-date {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(20px, 2.5vw, 25px);
-    font-weight: 600;
-    color: #fff;
-    margin-bottom: 20px;
-    line-height: 1.2;
-  }
-  .agenda-day-title {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 16px;
-    font-weight: 700;
-    color: #C9A24D;
-    line-height: 1.5;
-    margin-bottom: 18px;
-  }
-  .agenda-topics { display: flex; flex-direction: column; gap: 14px; }
-  .agenda-topic {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.10);
-    border-left: 3px solid #C9A24D;
-    border-radius: 8px;
-    padding: 22px 24px;
-  }
-  .agenda-topic-emoji { font-size: 30px; line-height: 1; margin-bottom: 10px; display: block; }
-  .agenda-topic-title {
-    display: block;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 17px;
-    font-weight: 700;
-    color: var(--teal-pale);
-    line-height: 1.35;
-    margin-bottom: 8px;
-  }
-  .agenda-topic-desc {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 16px;
-    color: #fff;
-    opacity: 0.85;
-    line-height: 1.65;
-  }
-  .agenda-divider { border: none; border-top: 1px solid rgba(255,255,255,0.10); margin: 0 0 36px; width: 100%; max-width: 720px; }
+.video-wrap {
+  width: 100%; max-width: 420px; margin: 0 auto 8px;
+  border-radius: 10px; overflow: hidden;
+  border: 1px solid rgba(139,114,57,.25);
+  box-shadow: 0 8px 24px rgba(16,38,30,.18);
+}
 
-  /* ── FOOTER ── */
-  .site-footer {
-    background: linear-gradient(135deg, #1b5c50 0%, #0d2420 100%);
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 28px 40px;
-  }
-  .footer-logo img { max-width: 200px; display: block; mix-blend-mode: screen; }
-  .footer-links { display: flex; gap: 24px; list-style: none; }
-  .footer-links a {
-    color: #fff;
-    opacity: 0.7;
-    text-decoration: none;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 13px;
-    letter-spacing: 0.2px;
-    transition: opacity 0.2s ease;
-  }
-  .footer-links a:hover { opacity: 1; text-decoration: underline; }
-  .footer-copyright {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 12px;
-    color: #fff;
-    opacity: 0.7;
-    text-align: center;
-    flex: 1;
-    min-width: 200px;
-  }
+.microtext { font-size: 13px; color: var(--muted); margin-top: 16px; }
+.s-dark .microtext { color: rgba(242,233,218,.7); }
 
-  @media (max-width: 767px) {
-    .progress-inner { padding: 20px 18px; }
-    .progress-labels { font-size: 10px; letter-spacing: 2px; }
-    .block { padding: 48px 18px; }
-    .block .lead { font-size: 16px; margin-bottom: 26px; }
-    .cal-buttons { flex-direction: column; align-items: stretch; }
-    .cal-btn { width: 100%; padding: 16px 24px; font-size: 14px; letter-spacing: 1px; }
-    .site-footer { flex-direction: column; text-align: center; padding: 24px 20px; }
-    .footer-links { justify-content: center; }
-    .footer-logo img { max-width: 150px; }
-  }
+/* ── BUTTONS: eine Pille, Gold-Verlauf, dunkler Text ── */
+.cal-buttons { display: flex; flex-direction: column; gap: 14px; align-items: center; margin-top: 8px; }
+@keyframes pulse {
+  0%, 100% { transform: scale(1);    box-shadow: 0 6px 24px rgba(139,114,57,.35); }
+  50%      { transform: scale(1.04); box-shadow: 0 14px 40px rgba(203,171,115,.6); }
+}
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; max-width: 340px; min-height: 54px; padding: 0 24px;
+  background: var(--gold-grad); color: var(--text);
+  font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 14px;
+  letter-spacing: .05em; text-transform: uppercase; text-decoration: none; text-align: center;
+  border: none; border-radius: 999px; cursor: pointer;
+  animation: pulse 2.2s ease-in-out infinite;
+}
+.btn:hover { animation-play-state: paused; opacity: .92; }
+.btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+.btn-emoji { font-size: 16px; line-height: 1; flex-shrink: 0; }
+
+/* ── FOOTER ── */
+.site-footer {
+  background: var(--emerald);
+  border-radius: 50% 50% 0 0 / var(--curve) var(--curve) 0 0; margin-top: calc(var(--curve) * -1); position: relative; z-index: 3;
+  padding: calc(40px + var(--curve)) 22px 32px; text-align: center; font-size: 12px; color: rgba(242,233,218,.6);
+}
+.site-footer img { display: block; width: 150px; margin: 0 auto 14px; }
+.site-footer a { color: inherit; margin: 0 8px; text-decoration: none; }
+.site-footer a:hover { color: var(--beige); text-decoration: underline; }
+.site-footer p { margin-top: 10px; }
+
+@media (min-width: 900px) {
+  body { font-size: 17px; }
+  section.block { padding: 100px 60px; }
+  section.s-ivory { padding-bottom: 32px; }
+  section.s-beige { padding-top: 56px; padding-bottom: calc(100px + var(--curve)); }
+  section.s-intro { padding-bottom: 0; }
+  section.s-dark { padding: calc(100px + var(--curve)) 60px; }
+  section.s-tan { padding-top: calc(100px + var(--curve)); padding-bottom: calc(100px + var(--curve)); }
+  .block h1 { font-size: clamp(40px, 4vw, 56px); max-width: 26ch; }
+  .block h2 { font-size: clamp(34px, 3.4vw, 46px); }
+  p.lead { font-size: 18px; max-width: 52ch; }
+  .video-wrap { max-width: 560px; }
+  .cal-buttons { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .btn { width: auto; min-width: 260px; max-width: none; font-size: 15px; }
+}
+
+/* ── Design wie /webinar-vip/: dunkler Hero mit Glow, abwechselnd hell/dunkel ── */
+.site-header { background: #0c2a20; border-bottom: 1px solid rgba(255,255,255,.1); }
+.site-header .wrap { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 24px; }
+.site-header img { height: 24px; width: auto; display: block; }
+.header-info { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; text-align: right; }
+@media (max-width: 680px) {
+  .site-header .wrap { flex-direction: column; gap: 10px; padding: 14px 24px; }
+  .header-info { text-align: center; white-space: nowrap; font-size: clamp(8px, 2.9vw, 11px); letter-spacing: .03em; }
+}
+.s-beige.s-intro, .s-dark { background: radial-gradient(ellipse at top, #2a5644, transparent 62%), #0c2a20; color: #fff; }
+.s-beige.s-intro h1, .s-dark h2 { color: #fff; }
+.s-beige.s-intro .gold-text, .s-dark .gold-text { background-image: var(--gold-grad); }
+.s-dark p.lead { color: rgba(255,255,255,.88); }
+.s-dark .microtext { color: rgba(255,255,255,.7); }
+.s-beige { background: #faf6ee; }
+.s-tan { background: #f2eadd; }
+section.s-beige.s-intro { padding-top: 64px; padding-bottom: 72px; }
+.s-intro .video-wrap { border-radius: 18px; border: 1px solid rgba(201,162,77,.3); box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+section.s-beige:not(.s-intro) { padding-top: 72px; }
+.site-footer { background: #092219; }
+@media (min-width: 900px) {
+  section.s-beige.s-intro { padding-top: 84px; padding-bottom: 100px; }
+  section.s-beige:not(.s-intro) { padding-top: 100px; }
+}
 </style>
 </head>
 <body>
@@ -282,49 +186,47 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<div class="page-frame">
+<main class="page">
 
-  <!-- ── PROGRESS BAR ── -->
-  <div class="progress-wrap">
-    <div class="progress-inner">
-      <div class="progress-labels">
-        <span class="left">Du bist dabei</span>
-        <span class="right">100 %</span>
-      </div>
-      <div class="progress-track">
-        <div class="progress-fill"></div>
-      </div>
+  <!-- ── HEADER ── -->
+  <header class="site-header">
+    <div class="wrap">
+      <img src="../Bilder/Feminess-Logo-Gold.png" alt="Feminess">
+      <p class="header-info">ROOT to RISE · 15. November 2026 · 10–12 Uhr</p>
+    </div>
+  </header>
+
+  <!-- ── TOP BANNER / FORTSCHRITT ── -->
+  <div class="topbar">
+    <div class="topbar-labels">
+      <span>Nur noch ein Schritt</span>
+      <span>100 %</span>
+    </div>
+    <div class="topbar-track">
+      <div class="topbar-fill"></div>
     </div>
   </div>
 
-  <!-- ── INTRO / VIDEO (dunkel) ── -->
-  <section class="block dark">
-    <h2>Herzlichen Glückwunsch!<br>Dein Platz ist erfolgreich reserviert.</h2>
+  <!-- ── INTRO / VIDEO ── -->
+  <section class="block s-beige s-intro">
+    <h1>Achtung! Nur noch <span class="gold-text">wenige Schritte</span>, um deine Anmeldung abzuschließen.</h1>
 
-    <p class="lead">
-      Du hast soeben eine E-Mail mit deiner Teilnahmebestätigung zur <strong>TRUE SPIRIT Business Live-Class</strong> erhalten, inklusive aller Infos zu deinem VIP-Paket, falls du es dir gesichert hast.
-    </p>
-
-    <p class="lead">
-      Schau dir jetzt das Video an und folge den Schritten unten.
-    </p>
-
-    <div class="video-wrap">
-      <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1223360983?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="TSB DS"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+    <div class="video-wrap" style="margin-top:24px;">
+      <div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/790398/0c18bd95-bbc7-49f1-8955-d2eae781c3b3?autoplay=false&amp;loop=false&amp;muted=false&amp;preload=true&amp;responsive=true" loading="lazy" style="border:0;position:absolute;top:0;left:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true" title="Webinar Video"></iframe></div>
     </div>
   </section>
 
-  <!-- ── SCHRITT 1: KALENDER (hell) ── -->
-  <section class="block">
-    <span class="step-kicker">Schritt 1</span>
-    <h2>Blockiere dir jetzt sofort alle 3 Tage in deinem Kalender:</h2>
+  <!-- ── SCHRITT 1: KALENDER ── -->
+  <section class="block s-beige">
+    <span class="eyebrow">Schritt 1</span>
+    <h2>Trage dir jetzt den <span class="gold-text">Termin in deinen Kalender</span> ein:</h2>
 
-    <p class="lead">
-      Trag dir Dienstag bis Donnerstag, <strong>22.–24. September 2026</strong>, jeweils <strong>11 bis 13 Uhr</strong>, ein – bevor etwas anderes diesen Raum besetzt. Das ist der wichtigste Schritt, den du jetzt tun kannst.
-    </p>
+    <p class="lead">Klicke hier, um dir den Termin in den Kalender einzutragen. Wenn du LIVE dabei bist, erlebst du die volle Energie des Webinars und kannst deine Fragen stellen - was in einer Aufzeichnung nicht möglich ist.</p>
+
+    <p class="lead">Das Webinar findet am <strong>15. November</strong> von <strong>10 bis 12 Uhr</strong> statt.</p>
 
     <div class="cal-buttons">
-      <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=TRUE+SPIRIT+Business+Workshop&dates=20260922T090000Z%2F20260924T110000Z&details=Feminess+TRUE+SPIRIT+Business+Workshop+%7C+22.%E2%80%9324.+September+2026%0ADen+Zugangslink+erh%C3%A4ltst+du+am+Morgen+des+22.+September.&location=Online+%28Zoom%29" target="_blank" rel="noopener" class="cal-btn">
+      <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=ROOT%20TO%20RISE%20%E2%80%93%20Free%20%26%20Live%20Webinar&dates=20261115T090000Z/20261115T110000Z&details=Dein%20Webinar-Termin%20mit%20Feminess.%20Den%20Zugangslink%20erh%C3%A4ltst%20du%20per%20E-Mail.&location=Online%20(Link%20per%20E-Mail)" target="_blank" rel="noopener" class="btn">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <rect x="3" y="4" width="18" height="18" rx="2"/>
           <line x1="16" y1="2" x2="16" y2="6"/>
@@ -333,188 +235,67 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </svg>
         Google Kalender
       </a>
-      <a href="#" onclick="downloadICS(); return false;" class="cal-btn">
-        <span class="cal-btn-emoji" aria-hidden="true">📅</span>
+      <a href="webinar-termin.ics" download class="btn">
+        <span class="btn-emoji" aria-hidden="true">📅</span>
         Sonstige Kalender
       </a>
     </div>
   </section>
 
-  <!-- ── SCHRITT 2: TELEGRAM (dunkel) ── -->
-  <section class="block dark">
-    <span class="step-kicker">Schritt 2</span>
-    <h2>Tritt jetzt der Feminess-Community bei.</h2>
+  <!-- ── SCHRITT 2: TELEGRAM ── -->
+  <section class="block s-dark">
+    <span class="eyebrow">Schritt 2</span>
+    <h2>Warte nicht auf das Webinar.<br>Fang <span class="gold-text">jetzt</span> an.</h2>
 
-    <p class="lead">
-      Tritt unserer exklusiven Community für weibliche Coaches, Berater und Therapeuten bei, die ihr Business skalieren wollen, ohne sich dafür aufzugeben.
-    </p>
+    <p class="lead">Du bekommst hier Impulse &amp; Dinge, die ich sonst nirgends teile. Nicht später. Nicht öffentlich. Jetzt. Hier.</p>
 
-    <p class="lead">
-      Dort bekommst du alle wichtigen Updates zur <strong>TRUE SPIRIT Business Live-Class</strong>, Austausch mit Gleichgesinnten und den direkten Zugang zu Marina.
-    </p>
+    <p class="lead">Du wirst in diesem Raum bereits anfangen, deine Muster zu durchschauen und zu durchbrechen. Live. Während du vielleicht noch überlegst.</p>
+
+    <p class="lead">Und genau dieser eine Klick? Das ist schon der erste Schritt.</p>
+
+    <p class="lead">Raus aus dem Kopf, in dem du sonst allein bist. Rein in einen geschützten Raum, der dich trägt und in deine volle Energie bringt, ohne dass du dich erklären musst.</p>
 
     <div class="cal-buttons">
-      <a href="https://t.me/+jMPD3ni3hgo0YWU6" target="_blank" rel="noopener" class="cal-btn">
+      <a href="https://t.me/+jMPD3ni3hgo0YWU6" target="_blank" rel="noopener" class="btn">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path d="M21.05 3.16 2.7 10.3c-1.24.5-1.24 1.2-.23 1.5l4.7 1.47 1.8 5.5c.22.6.4.85.8.85.35 0 .5-.16.7-.35l1.9-1.85 4.75 3.5c.87.48 1.5.23 1.72-.8l3.12-14.7c.3-1.27-.48-1.85-1.31-1.55Zm-11.3 10.8-.4 4.2-1.6-4.9 9.4-8.5c.24-.2-.05-.32-.36-.13L8.1 12.3Z"/>
         </svg>
-        Jetzt der Community beitreten
+        Telegram Community beitreten
       </a>
     </div>
 
     <p class="microtext">Komm rein. Bevor du wieder nur zuschaust.</p>
   </section>
 
-  <!-- ── SCHRITT 3: INSTAGRAM (hell) ── -->
-  <section class="block">
-    <span class="step-kicker">Schritt 3</span>
-    <h2>Folge uns jetzt auf Instagram:</h2>
-
-    <p class="lead">
-      Verkürze dir die Wartezeit auf dieses exklusive Live-Event und lerne bereits jetzt mehr zum nervensystembasierten Businessaufbau. Erhalte regelmäßigen Input und verpasse keine wertvollen Inhalte mehr.
-    </p>
+  <!-- ── SCHRITT 3: UMFRAGE ── -->
+  <section class="block s-tan">
+    <span class="eyebrow">Schritt 3</span>
+    <h2>Fülle jetzt die <span class="gold-text">Umfrage</span> aus, damit wir das Webinar gezielt auf deine <span class="gold-text">Wünsche</span> und <span class="gold-text">Herausforderungen</span> anpassen können:</h2>
 
     <div class="cal-buttons">
-      <a href="https://www.instagram.com/feminess.de" target="_blank" rel="noopener" class="cal-btn">
+      <a href="https://forms.gle/amnph7Z2BFf8GYwq7" target="_blank" rel="noopener" class="btn">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="2" width="20" height="20" rx="5"/>
-          <circle cx="12" cy="12" r="4"/>
-          <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/>
+          <path d="M9 4h6a1 1 0 0 1 1 1v1H8V5a1 1 0 0 1 1-1Z"/>
+          <rect x="5" y="6" width="14" height="15" rx="2"/>
+          <line x1="9" y1="12" x2="15" y2="12"/>
+          <line x1="9" y1="16" x2="15" y2="16"/>
         </svg>
-        Instagram folgen
+        Zur Umfrage
       </a>
     </div>
   </section>
 
-  <!-- ── AGENDA (dunkel) ── -->
-  <section class="block dark">
-    <h2>Was in diesen 3 Tagen passiert:</h2>
-
-    <!-- TAG 1 -->
-    <div class="agenda-day">
-      <div class="agenda-day-label">Tag 1</div>
-      <div class="agenda-day-date">Dienstag, 22. September 2026 &nbsp;·&nbsp; 11–13 Uhr</div>
-      <p class="agenda-day-title">Deine Wachstums-Bremse lösen &amp; deine unverwechselbare Positionierung kreieren</p>
-
-      <div class="agenda-topics">
-        <div class="agenda-topic">
-          <span class="agenda-topic-emoji">🧠</span>
-          <strong class="agenda-topic-title">Root to Rise</strong>
-          <p class="agenda-topic-desc">Warum du dir den A... aufreißt und trotzdem immer wieder an eine Umsatz-Grenze stößt. Die Wurzel deiner Wachstums-Bremse liegt tiefer, als du denkst. → Du löst diese an der Wurzel und baust dein Business ab jetzt nach deinen eigenen Regeln und auf einem Fundament auf, das dich wirklich trägt.</p>
-        </div>
-        <div class="agenda-topic">
-          <span class="agenda-topic-emoji">✨</span>
-          <strong class="agenda-topic-title">The Identity Blueprint</strong>
-          <p class="agenda-topic-desc">Warum du das Gefühl hast, dich für dein Business verbiegen zu müssen. → Du findest raus, welches Angebot, welche Nische und Strategie wirklich zu dir passen. Schluss mit der Anpassung, ab sofort bist du nur noch DU SELBST.</p>
-        </div>
-        <div class="agenda-topic">
-          <span class="agenda-topic-emoji">🎯</span>
-          <strong class="agenda-topic-title">Power of Positioning</strong>
-          <p class="agenda-topic-desc">Warum du so viel tust und trotzdem nicht den gewünschten CashFlow hast, den du dir wünschst. → Zeig endlich der Welt wer du wirklich bist und werde damit zur 1. Wahl für deine Perfect Match Kunden.</p>
-        </div>
-      </div>
-    </div>
-
-    <hr class="agenda-divider">
-
-    <!-- TAG 2 -->
-    <div class="agenda-day">
-      <div class="agenda-day-label">Tag 2</div>
-      <div class="agenda-day-date">Mittwoch, 23. September 2026 &nbsp;·&nbsp; 11–13 Uhr</div>
-      <p class="agenda-day-title">Dein unwiderstehliches Angebot &amp; der Verkauf, der sich nicht wie Verkaufen anfühlt</p>
-
-      <div class="agenda-topics">
-        <div class="agenda-topic">
-          <span class="agenda-topic-emoji">💎</span>
-          <strong class="agenda-topic-title">Art of Offer</strong>
-          <p class="agenda-topic-desc">Warum bei deinem Angebot die Kunden dir nicht die Tür einrennen, wie du es dir wünschst. → Du entwickelst ein Angebot das zu dir passt, nicht zum Trend. Das was bei deinen Perfect Match Kunden sofort das Gefühl von „haben wollen" auslöst. Weniger pushy, dafür mehr sexy.</p>
-        </div>
-        <div class="agenda-topic">
-          <span class="agenda-topic-emoji">🚀</span>
-          <strong class="agenda-topic-title">Secret of Sales</strong>
-          <p class="agenda-topic-desc">Warum sich Verkaufen für dich bisher unangenehm und nach Überreden angefühlt hat. → Du erlebst, wie einfach Verkaufen sein kann, wenn dein Gegenüber innerlich schon längst JA zu dir gesagt hat, bevor du überhaupt präsentierst. Kein Pitchen. Kein Drängen. Keine Rabatt-Schlacht. Nur Klarheit auf beiden Seiten.</p>
-        </div>
-      </div>
-    </div>
-
-    <hr class="agenda-divider">
-
-    <!-- TAG 3 -->
-    <div class="agenda-day">
-      <div class="agenda-day-label">Tag 3</div>
-      <div class="agenda-day-date">Donnerstag, 24. September 2026 &nbsp;·&nbsp; 11–13 Uhr</div>
-      <p class="agenda-day-title">Mache aus Followern Kunden &amp; verdiene, was du wert bist</p>
-
-      <div class="agenda-topics">
-        <div class="agenda-topic">
-          <span class="agenda-topic-emoji">📣</span>
-          <strong class="agenda-topic-title">Mastery of Marketing</strong>
-          <p class="agenda-topic-desc">Warum deine Expertise in deinem Content nicht erkannt wird, obwohl deine Kunden es in eurer Zusammenarbeit sofort spüren. → Du lernst, wie du deine Einzigartigkeit und Tiefe schon im Marketing kommunizierst und genau damit die Richtigen ansprichst. Kein Content-Hustle, kein Hinterherjagen des Algorithmus.</p>
-        </div>
-        <div class="agenda-topic">
-          <span class="agenda-topic-emoji">💰</span>
-          <strong class="agenda-topic-title">Mastery of Money</strong>
-          <p class="agenda-topic-desc">Warum dein Umsatz sich anfühlt wie Glücksspiel. Mal ein guter Monat, dann wieder Flaute, und du kannst nie wirklich sagen, woran es lag. → Du baust dir deinen CashFlow, der nicht vom Zufall abhängt, sondern von deiner Wahrhaftigkeit. Sicher, stabil und unabhängig davon, ob du gerade etwas machst, oder am Strand deine Kokosnüsse schlürfst.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── LIVESTREAM CTA (hell) ── -->
-  <section class="block">
-    <h2>Wir sehen uns live.</h2>
-
-    <p class="lead">
-      Den Zugangslink zum Workshop erhältst du am Morgen des 22. September. Bis dahin: Bereite dich vor, blockiere dir die Zeit und freu dich auf
-      <strong>3 Tage, die dein Business komplett verändern.</strong>
-    </p>
-  </section>
-
   <!-- ── FOOTER ── -->
   <footer class="site-footer">
-    <div class="footer-logo">
-      <img src="../Bilder/Feminess-Logo-Gold.png" alt="Feminess">
+    <img src="../Bilder/Feminess-Logo-Gold.png" alt="Feminess">
+    <div>
+      <a href="https://feminess.github.io/Datenschutz/">Datenschutzerklärung</a>
+      <a href="https://feminess.github.io/Impressum/">Impressum</a>
     </div>
-    <ul class="footer-links">
-      <li><a href="https://feminess.github.io/Datenschutz/">Datenschutzerklärung</a></li>
-      <li><a href="https://feminess.github.io/Impressum/">Impressum</a></li>
-    </ul>
-    <div class="footer-copyright">© 2026 FEMINESS – MARINA HENZE</div>
+    <p>© 2026 FEMINESS – MARINA HENZE</p>
   </footer>
 
-</div>
+</main>
 
-<script>
-function downloadICS() {
-  var ics = [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//Feminess//Marina Henze//DE',
-    'BEGIN:VEVENT',
-    'UID:true-spirit-business-workshop-2026@feminess.de',
-    'DTSTAMP:20260601T000000Z',
-    'DTSTART:20260922T090000Z',
-    'DTEND:20260924T110000Z',
-    'SUMMARY:TRUE SPIRIT Business Workshop | Feminess',
-    'DESCRIPTION:Feminess TRUE SPIRIT Business Workshop\\n22.–24. September 2026\\n11–13 Uhr\\nDen Zugangslink erhältst du am Morgen des 22. September.',
-    'LOCATION:Online (Zoom)',
-    'STATUS:CONFIRMED',
-    'BEGIN:VALARM',
-    'TRIGGER:-PT60M',
-    'ACTION:DISPLAY',
-    'DESCRIPTION:TRUE SPIRIT Business Workshop beginnt in 1 Stunde',
-    'END:VALARM',
-    'END:VEVENT',
-    'END:VCALENDAR'
-  ].join('\r\n');
-  var blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-  var link = document.createElement('a');
-  link.href = URL.createObjectURL(blob);
-  link.download = 'true-spirit-business-workshop.ics';
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-}
-</script>
 </body>
 </html>
