@@ -51,7 +51,7 @@ body {
   background: var(--off-white);
   color: #0a3828;
   font-family: 'Montserrat', sans-serif;
-  font-size: 18px;
+  font-size: 21px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -65,7 +65,7 @@ body {
 }
 .topbar p {
   font-family: 'Montserrat', sans-serif;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -82,7 +82,7 @@ body {
 .progress-labels { display: flex; justify-content: space-between; margin-bottom: 8px; }
 .progress-label {
   font-family: 'Montserrat', sans-serif;
-  font-size: 18px;
+  font-size: 21px;
   font-weight: 400;
   letter-spacing: normal;
   text-transform: none;
@@ -93,7 +93,7 @@ body {
 .progress-fill { height: 100%; width: 80%; background: var(--teal-pale); border-radius: 100px; }
 .confirm-kicker {
   font-family: 'Montserrat', sans-serif;
-  font-size: 18px;
+  font-size: 21px;
   font-weight: 400;
   letter-spacing: normal;
   text-transform: none;
@@ -124,7 +124,7 @@ body {
   -webkit-text-fill-color: inherit;
 }
 .hero-confirm p {
-  font-size: 18px;
+  font-size: 21px;
   color: #fff;
   max-width: 640px;
   margin: 0 auto 32px;
@@ -135,17 +135,19 @@ body {
 .video-embed { padding: 56.25% 0 0 0; position: relative; border-radius: 3px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.35); }
 .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
 
+.video-placeholder { aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; padding: 20px; border: 2px dashed var(--fc-gold); border-radius: 3px; background: rgba(255,255,255,0.06); color: var(--fc-gold-light); font-size: 21px; }
+
 /* ── QUICK UPSELL ── */
 .section-quick-upsell { padding: 64px 0 56px; background: #fff; border-bottom: 1px solid var(--beige); text-align: center; }
 .quick-scarcity {
   display: flex; align-items: center; justify-content: center; gap: 10px;
-  font-size: 15px; color: #0a3828; margin-bottom: 28px; flex-wrap: wrap;
+  font-size: 19px; color: #0a3828; margin-bottom: 28px; flex-wrap: wrap;
 }
 .quick-scarcity strong { color: var(--rose); font-weight: 700; }
 .scarcity-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--rose); flex-shrink: 0; animation: pulse-dot 1.5s ease-in-out infinite; }
 @keyframes pulse-dot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.7); } }
 .quick-price-block { margin-bottom: 28px; }
-.quick-old-price { font-size: 16px; color: var(--warm-gray); margin-bottom: 4px; }
+.quick-old-price { font-size: 20px; color: var(--warm-gray); margin-bottom: 4px; }
 .quick-old-price span { text-decoration: line-through; text-decoration-color: var(--rose-light); }
 .quick-new-price { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 5vw, 40px); font-weight: 600; color: #0a3828; }
 .quick-new-price strong { color: var(--teal-dark); font-weight: 600; }
@@ -160,7 +162,7 @@ body {
   padding: 20px 36px;
   border-radius: 999px;
   font-family: 'Montserrat', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -177,7 +179,7 @@ body {
   50%      { transform: scale(1.03); box-shadow: 0 10px 36px rgba(138,106,58,0.58); }
 }
 .cta-decline {
-  display: block; text-align: center; font-size: 13px; color: var(--warm-gray);
+  display: block; text-align: center; font-size: 16px; color: var(--warm-gray);
   text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
 }
 .cta-decline:hover { color: var(--teal); }
@@ -185,7 +187,7 @@ body {
 /* ── INCLUDES SECTION ── */
 .section-includes { padding: 80px 0; background: #fff; }
 .includes-intro {
-  font-size: 11px; font-weight: 700; letter-spacing: 3.5px; text-transform: uppercase;
+  font-size: 14px; font-weight: 700; letter-spacing: 3.5px; text-transform: uppercase;
   color: var(--teal); margin-bottom: 14px; display: flex; align-items: center; gap: 12px;
 }
 .includes-intro::after { content: ''; flex: 1; max-width: 36px; height: 1px; background: var(--teal); opacity: 0.4; }
@@ -195,7 +197,7 @@ body {
 }
 .includes-headline em { color: inherit; font-weight: 600; }
 .includes-intro-text {
-  font-size: 17px; color: #0a3828; line-height: 1.75; margin-bottom: 40px;
+  font-size: 21px; color: #0a3828; line-height: 1.75; margin-bottom: 40px;
   padding: 22px 26px; background: var(--cream); border-left: 3px solid var(--teal); border-radius: 2px;
 }
 
@@ -205,58 +207,58 @@ body {
 }
 .include-item:last-of-type { border-bottom: none; }
 .include-item-emoji {
-  font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600;
+  font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600;
   color: var(--teal-dark); padding-top: 4px; text-align: center;
 }
-.include-item-body h3 { font-size: 18px; font-weight: 700; color: #0a3828; margin-bottom: 8px; line-height: 1.3; }
-.include-item-body p { font-size: 16px; color: var(--warm-gray); line-height: 1.65; }
+.include-item-body h3 { font-size: 21px; font-weight: 700; color: #0a3828; margin-bottom: 8px; line-height: 1.3; }
+.include-item-body p { font-size: 20px; color: var(--warm-gray); line-height: 1.65; }
 .include-item-body p strong { color: #0a3828; font-weight: 700; }
-.include-item-eyebrow { display: block; font-size: 12px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--teal); margin-bottom: 4px; }
-.include-item-body h4 { font-size: 14px; font-weight: 700; letter-spacing: 1px; color: var(--teal-dark); margin: 16px 0 4px; }
+.include-item-eyebrow { display: block; font-size: 15px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--teal); margin-bottom: 4px; }
+.include-item-body h4 { font-size: 17px; font-weight: 700; letter-spacing: 1px; color: var(--teal-dark); margin: 16px 0 4px; }
 .include-item-body p + p { margin-top: 12px; }
 .include-item-value { flex-shrink: 0; text-align: right; }
 .include-item-value-label {
-  font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
   color: var(--warm-gray); display: block; margin-bottom: 3px;
 }
 .include-item-value-amount {
-  font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600;
+  font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600;
   color: var(--teal-dark); display: block; white-space: nowrap;
 }
-.include-item-value-priceless { font-size: 15px !important; white-space: normal !important; text-align: right; line-height: 1.3; }
+.include-item-value-priceless { font-size: 19px !important; white-space: normal !important; text-align: right; line-height: 1.3; }
 
 /* ── VALUE SUMMARY (dunkle Karte in heller Sektion) ── */
 .value-summary { margin-top: 44px; background: linear-gradient(135deg, #1b5c50 0%, #0d2420 100%); border-radius: 3px; padding: 40px 40px 44px; }
 .value-summary-title {
-  font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase;
+  font-size: 14px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase;
   color: var(--teal-pale); margin-bottom: 22px; display: flex; align-items: center; gap: 12px;
 }
 .value-summary-title::after { content: ''; flex: 1; height: 1px; background: rgba(255,255,255,0.18); }
 .value-summary-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 26px; }
 .value-summary-list li {
   display: flex; justify-content: space-between; align-items: center; gap: 16px;
-  font-size: 16px; color: #fff; line-height: 1.5; padding-bottom: 12px;
+  font-size: 20px; color: #fff; line-height: 1.5; padding-bottom: 12px;
   border-bottom: 1px solid rgba(255,255,255,0.10);
 }
 .value-summary-list li:last-child { border-bottom: none; padding-bottom: 0; }
 .value-summary-list li span:last-child {
-  font-family: 'Cormorant Garamond', serif; font-size: 18px; color: #fff; white-space: nowrap; flex-shrink: 0;
+  font-family: 'Cormorant Garamond', serif; font-size: 21px; color: #fff; white-space: nowrap; flex-shrink: 0;
 }
 .value-summary-total {
   display: flex; justify-content: space-between; align-items: center; gap: 16px;
   padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.18);
 }
-.value-summary-total-label { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--teal-pale); }
+.value-summary-total-label { font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--teal-pale); }
 .value-summary-total-amount {
-  font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600; color: #fff;
+  font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 600; color: #fff;
   text-decoration: line-through; text-decoration-color: var(--rose-light); opacity: 0.6; white-space: nowrap;
 }
 .value-summary-you-pay {
   display: flex; justify-content: space-between; align-items: center; gap: 16px;
   margin-top: 14px; padding: 18px 22px; background: rgba(255,255,255,0.10); border-radius: 2px;
 }
-.value-summary-you-pay-label { font-size: 15px; font-weight: 700; color: #fff; letter-spacing: 0.5px; }
-.value-summary-you-pay-amount { font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; color: #fff; white-space: nowrap; }
+.value-summary-you-pay-label { font-size: 19px; font-weight: 700; color: #fff; letter-spacing: 0.5px; }
+.value-summary-you-pay-amount { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 600; color: #fff; white-space: nowrap; }
 .value-summary .btn-cta { display: block; margin: 26px auto 0; }
 
 /* ── IMAGE STRIP ── */
@@ -283,7 +285,7 @@ body {
   line-height: 1.15; color: #fff; margin-bottom: 14px;
 }
 .section-cta-2 h2 em { color: inherit; font-weight: 600; }
-.section-cta-2 p { font-size: 17px; color: #fff; margin-bottom: 14px; line-height: 1.65; }
+.section-cta-2 p { font-size: 21px; color: #fff; margin-bottom: 14px; line-height: 1.65; }
 .cta-2-scarcity { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 32px !important; }
 .cta-2-scarcity strong { color: var(--rose-light); }
 .cta-2-wrap { max-width: 480px; margin: 0 auto; }
@@ -292,7 +294,7 @@ body {
 
 /* ── FOOTER ── */
 .site-footer { background: #07291d; padding: 28px 40px; text-align: center; }
-.site-footer p { font-size: 13px; color: rgba(255,255,255,0.7); }
+.site-footer p { font-size: 16px; color: rgba(255,255,255,0.7); }
 .site-footer a { color: var(--teal-pale); text-decoration: none; font-weight: 700; }
 .site-footer a:hover { text-decoration: underline; }
 
@@ -301,7 +303,7 @@ body {
   .container { padding: 0 20px; }
   .hero-confirm { padding: 64px 20px 56px; }
   .include-item { grid-template-columns: 44px 1fr; gap: 0 14px; }
-  .include-item-emoji { font-size: 28px; }
+  .include-item-emoji { font-size: 30px; }
   .include-item-value { grid-column: 1 / -1; text-align: right; margin-top: 8px; }
   .value-summary { padding: 32px 24px; }
   .image-strip { height: 240px; }
@@ -333,13 +335,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="confirm-kicker">Du siehst diese Seite hier nur ein einziges Mal und danach nie wieder.</div>
 
     <h1>Ich habe noch <em>etwas für dich</em></h1>
-    <p>Herzlichen Glückwunsch! Du hast dich erfolgreich für THE NEXT ERA angemeldet!</p>
+    <p>Herzlichen Glückwunsch!<br><br>Du hast dich erfolgreich für THE NEXT ERA angemeldet!</p>
 
     <div class="video-wrapper">
-      <div class="video-embed">
-        <iframe src="https://player.vimeo.com/video/1223366406?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="TSB Inner Circle Paket"></iframe>
-      </div>
-      <script src="https://player.vimeo.com/api/player.js"></script>
+      <!-- Platzhalter: hier das neue Video einsetzen -->
+      <div class="video-placeholder"><span>Hier folgt das neue Video</span></div>
     </div>
 
     <p>Schau dir jetzt dieses Video bis zum Ende an, um zu erfahren, wie du das Maximum aus <strong>THE NEXT ERA</strong> herausholst!</p>
@@ -464,7 +464,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ── FOOTER ── -->
 <footer class="site-footer">
   <p>&copy; 2026 Feminess &nbsp;·&nbsp; Marina Henze &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://feminess.github.io/Impressum/">Impressum</a> &nbsp;|&nbsp; <a href="https://feminess.github.io/Datenschutz/">Datenschutz</a></p>
-  <p style="margin-top:14px;font-size:11px;color:rgba(255,255,255,0.45);max-width:640px;margin-left:auto;margin-right:auto;line-height:1.6;">This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.</p>
+  <p style="margin-top:14px;font-size:14px;color:rgba(255,255,255,0.45);max-width:640px;margin-left:auto;margin-right:auto;line-height:1.6;">This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.</p>
 </footer>
 
 </body>
