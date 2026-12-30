@@ -36,8 +36,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --gold-a:#8a5d1e;
   --gold-b:#d9a94b;
   --gold-c:#f7e6bb;
+  --pad:32px;
+  --fs-body:15px;--fs-script:30px;--fs-head:42px;--fs-display:72px;
   --sand-gradient:linear-gradient(135deg, #8A6A3A 0%, #C9A24D 35%, #F3DFA8 70%, #C9A24D 100%);
 }
+@media(max-width:374px){:root{--fs-script:28px;--fs-head:36px;--fs-display:60px}}
+@media(min-width:900px){:root{--fs-body:18px;--fs-script:38px;--fs-head:52px;--fs-display:96px}}
 .sand-text{
   background:var(--sand-gradient);
   -webkit-background-clip:text;background-clip:text;
@@ -55,12 +59,12 @@ body{
   overflow:hidden;position:relative;
 }
 img{display:block;width:100%}
-section{position:relative;padding:88px 22px}
+section{position:relative;padding:88px var(--pad)}
 section > *{position:relative;z-index:2}
 h1,h2,h3,.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;color:var(--cream)}
 .script{font-family:"Amsterdam Four",cursive;font-weight:400;display:inline-block;line-height:2.4;padding:14px 20px;margin-left:16px;-webkit-text-stroke:0.4px #C9A24D}
-.eyebrow{font-size:15px;line-height:1.3;letter-spacing:.16em;text-transform:uppercase;font-weight:700;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-p{margin:0;font-size:15px;line-height:1.55;color:var(--cream)}
+.eyebrow{font-size:var(--fs-body);line-height:1.3;letter-spacing:.16em;text-transform:uppercase;font-weight:700;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+p{margin:0;font-size:var(--fs-body);line-height:1.55;color:var(--cream)}
 b{color:var(--cream);font-weight:700}
 
 .gold-text{
@@ -78,7 +82,7 @@ b{color:var(--cream);font-weight:700}
   min-height:56px;padding:0 24px;border:0;border-radius:999px;
   background:linear-gradient(90deg, var(--gold-a) 0%, var(--gold-b) 25%, var(--gold-c) 50%, var(--gold-b) 75%, var(--gold-a) 100%);
   color:var(--bg);text-decoration:none;
-  font:800 15px/1 "Manrope";letter-spacing:.05em;text-transform:uppercase;
+  font:800 var(--fs-body)/1 "Manrope";letter-spacing:.05em;text-transform:uppercase;
   cursor:pointer;animation:pulse-btn 2.2s ease-in-out infinite;
 }
 .btn.outline{
@@ -86,15 +90,10 @@ b{color:var(--cream);font-weight:700}
   animation:none;box-shadow:none;
 }
 
-@media(min-width:400px){
-  :root{--pad:26px}
-  section{padding-left:26px;padding-right:26px}
-}
 
 @media(min-width:900px){
-  :root{--pad:110px}
+  :root{--pad:88px}
   .page{width:min(100%,1180px)}
-  section{padding-left:var(--pad);padding-right:var(--pad)}
 }
 
 /* HERO / ACTION FIRST */
@@ -110,16 +109,16 @@ b{color:var(--cream);font-weight:700}
 }
 .hero .check{background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .hero h1{
-  margin-top:20px;font-size:clamp(46px,14vw,74px);line-height:.72;
+  margin-top:20px;font-size:var(--fs-display);line-height:.72;
   letter-spacing:-.05em;text-transform:uppercase;
 }
 .hero .script{
   margin:10px 0 6px 22px;
-  font-size:clamp(26px,8vw,36px);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+  font-size:var(--fs-script);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
 }
 .hero-copy{
   max-width:340px;margin-top:8px;
-  font-size:15px;line-height:1.45
+  font-size:var(--fs-body);line-height:1.45
 }
 .generator{
   margin-top:40px;
@@ -128,19 +127,19 @@ b{color:var(--cream);font-weight:700}
 }
 .generator .label{
   display:block;margin-bottom:9px;
-  font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
+  font-size:var(--fs-body);font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
 }
 .fieldrow{display:grid;grid-template-columns:1fr auto;gap:8px}
 .generator input{
   min-width:0;height:56px;border:1px solid var(--hairline);
   border-radius:8px;background:rgba(255,255,255,.04);
-  padding:0 15px;font:600 15px/1 "Manrope";color:var(--cream);outline:none
+  padding:0 15px;font:600 var(--fs-body)/1 "Manrope";color:var(--cream);outline:none
 }
 .generator input::placeholder{color:rgba(243,237,226,.4)}
 .generator input:focus{border-color:var(--sand)}
 .generator button{padding:0 16px}
 .generator .note{
-  margin-top:12px;font-size:15px;line-height:1.4;color:rgba(243,237,226,.5)
+  margin-top:12px;font-size:var(--fs-body);line-height:1.4;color:rgba(243,237,226,.5)
 }
 .link-result{
   display:none;margin-top:18px;padding:18px;
@@ -148,17 +147,17 @@ b{color:var(--cream);font-weight:700}
 }
 .link-result.show{display:block}
 .link-result .mini{
-  font-size:15px;letter-spacing:.14em;text-transform:uppercase;
+  font-size:var(--fs-body);letter-spacing:.14em;text-transform:uppercase;
   font-weight:700;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;margin-bottom:10px
 }
 .generated-url{
-  font-size:15px;line-height:1.4;word-break:break-all;
+  font-size:var(--fs-body);line-height:1.4;word-break:break-all;
   padding:8px 0 15px;color:var(--cream)
 }
 .copybtn{
   width:100%;min-height:46px;border:1px solid rgba(243,237,226,.4);
   background:transparent;color:var(--cream);border-radius:999px;
-  font:800 15px/1 "Manrope";letter-spacing:.08em;text-transform:uppercase
+  font:800 var(--fs-body)/1 "Manrope";letter-spacing:.08em;text-transform:uppercase
 }
 
 /* MOMENTUM */
@@ -170,40 +169,40 @@ b{color:var(--cream);font-weight:700}
   background-color:var(--bg-alt);
 }
 .ready h2{
-  margin-top:20px;font-size:clamp(38px,11vw,56px);line-height:.78;letter-spacing:-.04em;text-transform:uppercase
+  margin-top:20px;font-size:var(--fs-head);line-height:.78;letter-spacing:-.04em;text-transform:uppercase
 }
 .ready .script{
-  display:block;margin:14px 0 26px 16px;font-size:clamp(24px,7vw,32px);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
+  display:block;margin:14px 0 26px 16px;font-size:var(--fs-script);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
 }
-.ready p{max-width:320px;font-size:15px}
+.ready p{max-width:320px;font-size:var(--fs-body)}
 .ready .line{
   margin:36px 0 0;
-  font-family:"Instrument Serif";font-style:italic;font-size:clamp(24px,7vw,32px);line-height:1.1;color:var(--cream)
+  font-family:"Instrument Serif";font-style:italic;font-size:var(--fs-script);line-height:1.1;color:var(--cream)
 }
 
 /* SHARE QUICK */
 .share{background:var(--bg);padding-bottom:0}
 .share h2{
-  margin:20px 0 44px;font-size:clamp(36px,10vw,48px);line-height:.85;letter-spacing:-.03em
+  margin:20px 0 44px;font-size:var(--fs-head);line-height:.85;letter-spacing:-.03em
 }
 .share-item{
   display:grid;grid-template-columns:44px 1fr;gap:14px;
   padding:26px 0;border-top:1px solid var(--hairline)
 }
-.share-item .n{font-family:"Instrument Serif";font-size:32px;line-height:1;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.share-item .n{font-family:"Instrument Serif";font-size:var(--fs-script);line-height:1;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .share-item h3{
-  margin:0 0 8px;font-family:"Manrope";font-size:15px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
+  margin:0 0 8px;font-family:"Manrope";font-size:var(--fs-body);font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
 }
-.share-item p{font-size:15px}
+.share-item p{font-size:var(--fs-body)}
 .sample{
   margin-top:14px;padding:18px;background:var(--bg-alt);border-left:2px solid var(--sand);border-radius:0 8px 8px 0;
-  font-family:"Instrument Serif";font-style:italic;font-size:19px;line-height:1.25;color:var(--cream)
+  font-family:"Instrument Serif";font-style:italic;font-size:var(--fs-body);line-height:1.25;color:var(--cream)
 }
 .toolrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .smallbtn{
   min-height:42px;padding:0 14px;border:1px solid var(--hairline);
   background:transparent;color:var(--cream);border-radius:999px;
-  font:800 15px/1 "Manrope";letter-spacing:.06em;text-transform:uppercase;
+  font:800 var(--fs-body)/1 "Manrope";letter-spacing:.06em;text-transform:uppercase;
   cursor:pointer
 }
 
@@ -211,7 +210,7 @@ b{color:var(--cream);font-weight:700}
 /* REWARDS CONDENSED */
 .rewards{background:var(--bg)}
 .rewards h2{
-  margin:20px 0 44px;font-size:clamp(34px,9.5vw,46px);line-height:.85;letter-spacing:-.03em
+  margin:20px 0 44px;font-size:var(--fs-head);line-height:.85;letter-spacing:-.03em
 }
 .reward{
   display:grid;grid-template-columns:74px 1fr;gap:16px;
@@ -219,21 +218,21 @@ b{color:var(--cream);font-weight:700}
 }
 .reward-label{display:flex;flex-direction:column;align-items:flex-start}
 .reward .big{
-  font-family:"Instrument Serif";font-size:46px;line-height:.85;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
+  font-family:"Instrument Serif";font-size:var(--fs-head);line-height:.85;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
 }
 .reward h3{
-  margin:4px 0 0;font-family:"Manrope";font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
+  margin:4px 0 0;font-family:"Manrope";font-size:var(--fs-body);font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
 }
-.reward p{--rp-size:clamp(34px,9vw,44px);font-family:"Instrument Serif";font-size:var(--rp-size);line-height:.9}
+.reward p{font-family:"Instrument Serif";font-size:var(--fs-head);line-height:.9}
 .reward-sub{
   display:block;margin-top:6px;
-  font-family:"Manrope";font-size:calc(var(--rp-size) - 15px);line-height:1.2;letter-spacing:normal
+  font-family:"Manrope";font-size:var(--fs-body);line-height:1.2;letter-spacing:normal
 }
 .reward .value{
-  margin-top:8px;font-family:"Manrope";font-size:clamp(34px,9.5vw,46px);line-height:.85;text-align:right;color:var(--cream)
+  margin-top:8px;font-family:"Manrope";font-size:var(--fs-head);line-height:.85;text-align:right;color:var(--cream)
 }
 .reward .value .sand-text{font-family:"Instrument Serif"}
-.value-label{font-size:clamp(15px,4vw,22px)}
+.value-label{font-size:var(--fs-body)}
 .provision{
   margin-top:44px;padding:40px 24px;border-radius:14px;
   background:
@@ -242,22 +241,22 @@ b{color:var(--cream);font-weight:700}
   background-color:var(--green);
 }
 .provision .ten{
-  margin-top:20px;font-family:"Instrument Serif";font-size:80px;line-height:.72;letter-spacing:-.04em
+  margin-top:20px;font-family:"Instrument Serif";font-size:var(--fs-display);line-height:.72;letter-spacing:-.04em
 }
-.provision p{margin-top:20px;font-size:15px;color:var(--cream)}
+.provision p{margin-top:20px;font-size:var(--fs-body);color:var(--cream)}
 
 /* HER */
 .her{
   padding-bottom:0;background:var(--bg)
 }
 .her h2{
-  margin-top:20px;font-size:clamp(42px,12vw,60px);line-height:.78;letter-spacing:-.04em;text-transform:uppercase;position:relative;z-index:3
+  margin-top:20px;font-size:var(--fs-head);line-height:.78;letter-spacing:-.04em;text-transform:uppercase;position:relative;z-index:3
 }
 .her .script{
   display:block;position:relative;z-index:3;margin:14px 0 26px 16px;
-  font-size:clamp(24px,7.5vw,34px);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
+  font-size:var(--fs-script);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
 }
-.her p{position:relative;z-index:3;max-width:300px;font-size:15px}
+.her p{position:relative;z-index:3;max-width:300px;font-size:var(--fs-body)}
 .figwrap{position:relative;overflow:hidden;background:var(--bg);margin:48px calc(-1 * var(--pad,22px)) 0;height:390px}
 .figwrap img{
   width:100%;height:100%;object-fit:cover;object-position:center 22%;
@@ -286,9 +285,9 @@ b{color:var(--cream);font-weight:700}
 /* SUPPORT */
 .support{background:var(--bg-alt)}
 .support h2{
-  margin:20px 0 26px;font-size:clamp(32px,9vw,42px);line-height:.85;letter-spacing:-.03em
+  margin:20px 0 26px;font-size:var(--fs-head);line-height:.85;letter-spacing:-.03em
 }
-.support p{max-width:320px;font-size:15px}
+.support p{max-width:320px;font-size:var(--fs-body)}
 .support .btn{margin-top:30px;display:inline-flex}
 
 /* FINAL */
@@ -297,20 +296,20 @@ b{color:var(--cream);font-weight:700}
   min-height:640px;display:flex;flex-direction:column;justify-content:center
 }
 .final h2{
-  margin-top:20px;font-size:clamp(44px,13vw,64px);line-height:.76;letter-spacing:-.045em;text-transform:uppercase
+  margin-top:20px;font-size:var(--fs-head);line-height:.76;letter-spacing:-.045em;text-transform:uppercase
 }
 .final .script{
-  display:inline-block;margin:16px 0 26px 16px;padding:24px 0 14px;font-size:clamp(28px,8vw,38px);line-height:2.6;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
+  display:inline-block;margin:16px 0 26px 16px;padding:24px 0 14px;font-size:var(--fs-script);line-height:2.6;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
 }
-.final p{max-width:305px;font-size:15px}
+.final p{max-width:305px;font-size:var(--fs-body)}
 .final .send{
-  margin:40px 0 30px;font-family:"Instrument Serif";font-size:clamp(38px,11vw,52px);line-height:.82;letter-spacing:-.03em
+  margin:40px 0 30px;font-family:"Instrument Serif";font-size:var(--fs-head);line-height:.82;letter-spacing:-.03em
 }
 .final .btn{align-self:flex-start}
 .final .foot{
   margin-top:60px;margin-left:40px;
   font-family:"Amsterdam Four";
-  font-size:38px;
+  font-size:var(--fs-script);
   line-height:1.5;
   display:inline-block;
   padding:16px 20px;
@@ -336,13 +335,13 @@ b{color:var(--cream);font-weight:700}
 }
 .site-footer p{
   font-family:"Manrope",sans-serif;
-  font-size:15px;
+  font-size:var(--fs-body);
   color:#9ab8b4;
 }
 .site-footer a{color:#b8ddd8;text-decoration:none}
 .site-footer a:hover{text-decoration:underline}
 .disclaimer{
-  margin-top:14px;font-size:15px;color:#9ab8b4;
+  margin-top:14px;font-size:var(--fs-body);color:#9ab8b4;
   max-width:640px;margin-left:auto;margin-right:auto;line-height:1.6;
 }
 
@@ -357,20 +356,6 @@ b{color:var(--cream);font-weight:700}
   .hero-copy,.ready p,.her p,.support p,.final p,.generator,
   .share h2,.rewards h2,.share-item,.reward,.provision{max-width:none}
   .share-item{grid-template-columns:64px 1fr}
-
-  /* minimum 18px type size on desktop */
-  p,.eyebrow,.generator .label,.generator .note,.link-result .mini,
-  .share-item h3,.reward h3{font-size:18px}
-  .site-footer p,.disclaimer{font-size:18px}
-  .btn{font-size:18px}
-  .hero-copy{font-size:18px}
-  .generated-url{font-size:18px}
-  .copybtn{font-size:18px}
-  .share-item p{font-size:18px}
-  .smallbtn{font-size:18px}
-  .provision p{font-size:18px}
-  .support p{font-size:18px}
-  .ready p,.her p,.final p{font-size:18px}
 }
 </style>
 </head>
@@ -443,9 +428,9 @@ b{color:var(--cream);font-weight:700}
     <div>
       <h3>SOCIAL MEDIA POST | NEWSLETTER</h3>
       <p>Du möchtest nicht nur einzelne Frauen anschreiben?</p>
-      <p style="margin-top:9px">Dann teile THE NEXT ERA in deiner Story, Reels, Beiträge oder schicke direkt einen Newsletter. Textvorlagen findest du weiter unten auf dieser Seite.</p>
+      <p style="margin-top:9px">Dann teile THE NEXT ERA in deiner Story, Reels, Beiträge oder schicke direkt einen Newsletter.</p>
       <p style="margin-top:12px"><b>Wichtig:</b> Verwende dabei immer deinen persönlichen Ambassador-Link.</p>
-      <div class="script" style="font-size:clamp(25px,6vw,31px);line-height:2.6;padding:26px 0 14px;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;margin-top:14px">So wie es sich für dich gut anfühlt.</div>
+      <div class="script" style="font-size:var(--fs-script);line-height:2.6;padding:26px 0 14px;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;margin-top:14px">So wie es sich für dich gut anfühlt.</div>
     </div>
   </div>
   <div class="figwrap figwrap-tall">
@@ -460,15 +445,15 @@ b{color:var(--cream);font-weight:700}
   <div class="reward"><div class="reward-label"><div class="big">5</div><h3>FRAUEN</h3></div><div><p>Magnetic Sales Mastery</p><div class="value"><span class="value-label">Wert</span> <span class="sand-text">297 €</span></div></div></div>
   <div class="reward"><div class="reward-label"><div class="big">10</div><h3>FRAUEN</h3></div><div><p>The Workshop Code</p><div class="value"><span class="value-label">Wert</span> <span class="sand-text">497 €</span></div></div></div>
   <div class="reward"><div class="reward-label"><div class="big">20</div><h3>FRAUEN</h3></div><div><p>First Choice Route<span class="reward-sub">7 Wochen · 14 Live-Calls mit Marina &amp; Vera</span></p><div class="value"><span class="value-label">Wert</span> <span class="sand-text">997 €</span></div></div></div>
-  <div class="script" style="font-size:clamp(22px,7vw,30px);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;margin-top:30px">Wie weit kommst du?</div>
+  <div class="script" style="font-size:var(--fs-script);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;margin-top:30px">Wie weit kommst du?</div>
 
   <div class="provision">
     <div class="eyebrow">NICHT VERGESSEN</div>
     <div class="ten"><em class="gold-text">10%</em></div>
     <p>Wenn eine Frau durch deine Empfehlung zu THE NEXT ERA kommt und anschließend mit uns weitergeht, erhältst du zusätzlich:</p>
-    <div class="serif" style="font-size:clamp(34px,9vw,44px);line-height:.85;letter-spacing:-.03em;margin-top:30px;color:var(--cream)">10 % <br class="lb-desktop">PROVISION.</div>
+    <div class="serif" style="font-size:var(--fs-head);line-height:.85;letter-spacing:-.03em;margin-top:30px;color:var(--cream)">10 % <br class="lb-desktop">PROVISION.</div>
     <p style="margin-top:30px">Je nach Angebot können das etwa</p>
-    <div class="serif" style="font-size:clamp(38px,10vw,50px);line-height:.85;letter-spacing:-.03em;margin-top:10px"><em class="gold-text">150–700 €</em></div>
+    <div class="serif" style="font-size:var(--fs-head);line-height:.85;letter-spacing:-.03em;margin-top:10px"><em class="gold-text">150–700 €</em></div>
     <p style="margin-top:8px"><b>für einen einzigen Perfect Match sein.</b></p>
     <p style="margin-top:28px">Aber:</p>
     <p style="margin-top:10px"><b>Du musst nichts verkaufen.</b></p>
@@ -485,7 +470,7 @@ b{color:var(--cream);font-weight:700}
   <p style="margin-top:14px">Oder jemand, bei dem du schon länger denkst:</p>
   <p style="margin-top:14px"><b>„Da wartet eigentlich noch so viel mehr auf sie.“</b></p>
   <p style="margin-top:14px">Vielleicht ist sie nur <b>eine Nachricht</b> davon entfernt, THE NEXT ERA für sich zu entdecken.</p>
-  <div class="serif" style="position:relative;z-index:3;font-size:clamp(38px,11vw,50px);line-height:.82;letter-spacing:-.03em;margin-top:34px;color:var(--cream)">SENDE IHR <span class="gold-text">DEN LINK.</span></div>
+  <div class="serif" style="position:relative;z-index:3;font-size:var(--fs-head);line-height:.82;letter-spacing:-.03em;margin-top:34px;color:var(--cream)">SENDE IHR <span class="gold-text">DEN LINK.</span></div>
   <div class="figwrap figwrap-beach">
     <img src="../Bilder/marina-beach.jpg" alt="Marina" style="object-position:65% 0%">
   </div>
