@@ -207,17 +207,6 @@ b{color:var(--cream);font-weight:700}
   cursor:pointer
 }
 
-/* MATERIAL */
-.material{background:var(--bg-alt)}
-.material h2{
-  margin-top:20px;font-size:clamp(38px,11vw,52px);line-height:.8;letter-spacing:-.04em;text-transform:uppercase
-}
-.material .script{
-  display:block;margin:14px 0 24px 16px;font-size:clamp(22px,6.5vw,30px);background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent
-}
-.material p{max-width:310px;font-size:15px}
-.material .btn{margin-top:30px;display:inline-flex}
-.material .micro{margin-top:14px;font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:rgba(243,237,226,.5)}
 
 /* REWARDS CONDENSED */
 .rewards{background:var(--bg)}
@@ -282,9 +271,6 @@ b{color:var(--cream);font-weight:700}
 .figwrap::after{
   content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
   background:linear-gradient(to top, var(--bg) 0%, transparent 28%);
-}
-.figwrap-fade-alt::after{
-  background:linear-gradient(to top, var(--bg-alt) 0%, transparent 28%);
 }
 .figwrap-beach img{
   mask-image:linear-gradient(to bottom, transparent 0%, black 22%, black 82%, transparent 100%);
@@ -368,13 +354,13 @@ b{color:var(--cream);font-weight:700}
   .final{min-height:auto;padding-top:100px;padding-bottom:100px}
   .figwrap{height:560px}
   .figwrap.figwrap-tall{height:760px}
-  .hero-copy,.ready p,.material p,.her p,.support p,.final p,.generator,
+  .hero-copy,.ready p,.her p,.support p,.final p,.generator,
   .share h2,.rewards h2,.share-item,.reward,.provision{max-width:none}
   .share-item{grid-template-columns:64px 1fr}
 
   /* minimum 18px type size on desktop */
   p,.eyebrow,.generator .label,.generator .note,.link-result .mini,
-  .share-item h3,.material .micro,.reward h3{font-size:18px}
+  .share-item h3,.reward h3{font-size:18px}
   .site-footer p,.disclaimer{font-size:18px}
   .btn{font-size:18px}
   .hero-copy{font-size:18px}
@@ -384,7 +370,7 @@ b{color:var(--cream);font-weight:700}
   .smallbtn{font-size:18px}
   .provision p{font-size:18px}
   .support p{font-size:18px}
-  .ready p,.material p,.her p,.final p{font-size:18px}
+  .ready p,.her p,.final p{font-size:18px}
 }
 </style>
 </head>
@@ -462,20 +448,9 @@ b{color:var(--cream);font-weight:700}
       <div class="script" style="font-size:clamp(25px,6vw,31px);line-height:2.6;padding:26px 0 14px;background:var(--sand-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;margin-top:14px">So wie es sich für dich gut anfühlt.</div>
     </div>
   </div>
-  <div class="figwrap figwrap-tall figwrap-fade-alt">
+  <div class="figwrap figwrap-tall">
     <img src="../Bilder/marina-steps.jpg" alt="Marina" style="object-position:50% 20%">
   </div>
-</section>
-
-<section class="material" style="padding-top:48px">
-  <div class="eyebrow">WIR MACHEN ES EINFACH FÜR DICH</div>
-  <h2>READY <br class="lb-desktop"><span class="gold-text">TO SHARE.</span></h2>
-  <div class="script">Wir sind für dich da.</div>
-  <p>Du musst keine eigenen Grafiken bauen.</p>
-  <p style="margin-top:12px">Wir haben für dich <b>Bilder, Story-Vorlagen und Texte</b> vorbereitet, die du direkt für deine Empfehlung verwenden kannst.</p>
-  <p style="margin-top:15px">WhatsApp. Instagram. Telegram. Facebook. E-Mail uvm.</p>
-  <p style="margin-top:15px">Nimm, was zu dir passt.</p>
-  <a class="btn" href="https://bitrix24public.com/feminess.bitrix24.de/folder/8B5lzaE2RDXhMkZKMK9z" target="_blank" rel="noopener">WERBEMATERIAL HOLEN</a>
 </section>
 
 <section class="rewards">
